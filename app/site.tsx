@@ -757,22 +757,79 @@ export default function Site({ route }: { route: string }) {
                     <p>{scenario(slug)}</p>
                   </div>
                 )}
-                {controls}
                 {!slug && (
                   <>
-                    <div className="bar anchors">
-                      {Object.entries(cats).map(([k, v]) => (
-                        <a href={"#" + k} key={k}>
-                          {v}
-                        </a>
-                      ))}
+                    <p className="category-lead">
+                      Choose a category to explore its libraries, examples and
+                      interview questions.
+                    </p>
+                    <div
+                      className="category-index"
+                      role="navigation"
+                      aria-label="Category guides"
+                    >
+                      {Object.entries(cats).map(([key, name], i) => {
+                        const Icon = icons[i];
+                        const group = libs.filter((l) => l.category === key);
+                        return (
+                          <a href={url("categories/" + key)} key={key}>
+                            <span
+                              style={{
+                                background: gradients[i % gradients.length],
+                              }}
+                            >
+                              <Icon size={22} aria-hidden />
+                            </span>
+                            <div>
+                              <strong>{name}</strong>
+                              <small>
+                                {group.length} libraries ·{" "}
+                                {group
+                                  .slice(0, 2)
+                                  .map((l) => l.name)
+                                  .join(", ")}
+                              </small>
+                            </div>
+                            <ArrowUpRight size={18} aria-hidden />
+                          </a>
+                        );
+                      })}
                     </div>
+                    <h2 className="collection-title">All libraries</h2>
+                  </>
+                )}
+                {controls}
+                {!slug && (
+                  <div className="anchors">
+                    <select
+                      aria-label="Jump to category"
+                      value=""
+                      onChange={(e) => {
+                        const key = e.target.value;
+                        H(hidden.filter((id) => id !== key));
+                        requestAnimationFrame(() =>
+                          document.getElementById(key)?.scrollIntoView(),
+                        );
+                      }}
+                    >
+                      <option value="" disabled>
+                        Jump to category
+                      </option>
+                      {Object.entries(cats).map(
+                        ([k, v]) =>
+                          visible.some((l) => l.category === k) && (
+                            <option key={k} value={k}>
+                              {v}
+                            </option>
+                          ),
+                      )}
+                    </select>
                     <button
                       onClick={() => H(hidden.length ? [] : Object.keys(cats))}
                     >
                       {hidden.length ? "Expand" : "Collapse"} all
                     </button>
-                  </>
+                  </div>
                 )}
                 {Object.entries(cats).map(([k, v]) => {
                   let items = visible.filter((l) => l.category === k);

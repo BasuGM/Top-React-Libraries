@@ -25,7 +25,7 @@
 
 Browse the [collection](https://basugm.github.io/Top-React-Libraries/categories/) by engineering task. Jump to State Management, for example, then start a practice session for that group.
 
-![Category navigation and expanded State Management collection](docs/images/categories1440.png)
+![All ten category guides with library counts and examples](docs/images/categories1440.png)
 
 ### Compare approaches
 

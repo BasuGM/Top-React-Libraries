@@ -126,6 +126,14 @@ try {
       await p.screenshot({ path: "/tmp/" + path.split("/")[0] + w + ".png" });
     }
   }
+  await go("categories/");
+  const guides = p.getByRole("navigation", { name: "Category guides" }).getByRole("link");
+  if ((await guides.count()) !== 10) throw Error("Incomplete category overview");
+  await click("Collapse all");
+  await p.getByLabel("Jump to category").selectOption("utilities");
+  await p.locator("#utilities .row").first().waitFor();
+  await guides.first().click();
+  await p.waitForURL("**/categories/state-management/");
   await go("top-100/");
   await p.keyboard.press("Control+k");
   await p.locator("dialog input").fill("Zustand");

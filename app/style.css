@@ -728,20 +728,103 @@ dialog .menu {
   min-width: 0;
   max-width: 220px;
 }
+.category-lead {
+  margin: -16px 0 28px;
+  color: #55565e;
+}
+.category-index {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 16px;
+}
+.category-index a {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  background: var(--surface);
+  border-radius: 18px;
+}
+.category-index a:hover {
+  background: #efeff4;
+}
+.category-index span {
+  display: grid;
+  place-items: center;
+  color: white;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  flex: none;
+}
+.category-index strong {
+  font-size: 18px;
+  letter-spacing: -0.4px;
+  font-weight: 600;
+}
+.category-index small {
+  display: block;
+  color: #595961;
+  margin-top: 4px;
+  font-size: 14px;
+}
+.category-index a > svg {
+  margin-left: auto;
+  flex: none;
+  transition: transform 0.2s;
+}
+.category-index a:hover > svg {
+  transform: translate(2px, -2px);
+}
+.collection-title {
+  font-size: 32px;
+  margin: 56px 0 16px;
+}
 .anchors {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   position: sticky;
-  top: 146px;
+  top: 138px;
   background: white;
   z-index: 2;
-  padding: 12px 0;
-  flex-wrap: nowrap;
-  overflow: auto;
-  white-space: nowrap;
+  padding: 10px 0;
+  font-size: 14px;
 }
-.anchors a {
-  padding: 8px 14px;
-  border-radius: 24px;
-  background: var(--surface);
+.anchors select {
+  max-width: 60%;
+}
+.anchors + section {
+  margin-top: 20px;
+}
+@media (max-width: 950px) {
+  .category-index a {
+    gap: 10px;
+    padding: 12px;
+  }
+  .category-index strong {
+    font-size: 16px;
+  }
+  .category-index small {
+    font-size: 13px;
+  }
+  .category-index span {
+    width: 36px;
+    height: 36px;
+    border-radius: 11px;
+  }
+}
+@media (max-width: 740px) {
+  .category-index {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  .category-index a {
+    padding: 10px;
+  }
+  .category-index small {
+    font-size: 12px;
+  }
 }
 @media (max-width: 1120px) {
   .anchors {
