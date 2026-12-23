@@ -1,0 +1,100 @@
+Which parts of a Next.js page benefit from Server Components?
+What does createSlice generate from a reducer map?
+-
+How can a dashboard preserve its shell across nested routes?
+How does register connect a native input to the form?
+How would you locate the Save button without a CSS selector?
+Where can Axios attach an access token across requests?
+How do React Redux hooks find the right store?
+How can Tailwind express a responsive grid directly in markup?
+What does a Jest mock record about a call?
+How can a counter subscribe to just one Zustand field?
+-
+Where should a product define its shared MUI palette?
+How can Vitest observe calls without replacing the method?
+What lets a Playwright locator survive a DOM replacement?
+Which rendering decisions does TanStack Table leave to you?
+How can Apollo share an author across multiple posts?
+What does an error boundary render after a child throws?
+Why does user-event model more than a single change event?
+How can SWR display old data while checking for changes?
+How would you add a class only when a button is disabled?
+How does a tagged template become a styled component?
+What is the purpose of casting in Yup?
+Which pieces of field state does Formik coordinate?
+How does produce let callers write immutable updates?
+Why can React Window display a very long list with few nodes?
+How does Cypress handle an element that appears late?
+Where does MSW intercept a request in the application flow?
+What makes a Storybook story reproducible?
+How can date-fns add a day without changing the original date?
+How does Form.Item connect a control to the form store?
+Why use asChild for a Radix trigger?
+How does a motion element express an animation target?
+How does a Recharts line choose its values?
+When should search input use debounce?
+How does a resolver connect a schema to field errors?
+How can a Socket.IO sender receive confirmation of an event?
+Why split translations into namespaces?
+How do you report an exception handled by your own code?
+How does @use expose Sass members?
+What does a virtualizer return for visible items?
+What role do column definitions play in AG Grid?
+How can D3 map a sales value to a pixel position?
+How can React Select identify options across fresh API responses?
+What belongs in MantineProvider?
+Which padding survives merging p-2 with p-4?
+How does CVA turn a size prop into classes?
+What happens during Redux Persist rehydration?
+Where does a Jotai atom keep its current value?
+What happens to the original Day.js instance after add?
+How do you control a Lucide icon’s dimensions?
+How does a Chakra recipe standardize button variants?
+What can a bundle treemap reveal about a Next.js route?
+How does Emotion turn a css prop into applied styles?
+What does a GSAP timeline coordinate?
+How do sensors start a dnd kit interaction?
+Why put Three.js meshes under a common parent?
+-
+How can a route validate URL search state?
+How can a component detect entry into a scrolling panel?
+Why create a GraphQLClient instead of calling fetch directly?
+How does a tRPC client learn procedure input types?
+Which responsibilities does Headless UI retain for an unstyled menu?
+Why should selectable collection items have stable keys?
+How can classnames express an active tab?
+How does DayPicker represent different selection modes?
+How do you control the selected date from React state?
+What makes an observable read reactive in MobX?
+How does a machine constrain allowed events?
+What does react-chartjs-2 manage around a canvas?
+Who owns nodes and edges in a controlled flow?
+How can Virtuoso handle rows of unknown height?
+How do you render an icon from a specific icon family?
+Which checks can a dropzone perform before upload?
+How can React render Markdown without manually building HTML?
+Where should Sonner notifications be mounted?
+How can a loading toast become a success message in place?
+What does a React DnD backend connect?
+What determines the motion of a spring?
+What is a carousel scroll snap?
+What does Lottie React consume to play a design export?
+How does React Bootstrap separate styling from interactions?
+Why choose an unstyled PrimeReact component?
+Does a HeroUI v3 React app need a provider to render a button?
+Which fetch tasks does Ky simplify for JSON requests?
+How do exchanges process urql operations?
+How can several widgets reuse one WebSocket?
+What should a Valtio component read during render?
+How does Legend-State track a nested value?
+When does vanilla-extract generate CSS?
+How can a single variant style a card and its title together?
+How can a large TanStack form limit field rerenders?
+How can a currency input keep its value separate from display text?
+Which lifecycle phases can a Transition expose?
+How can a second drag start from the previous position?
+How does Lenis smooth a scroll target?
+Which parts of a Fiber scene can Drei simplify?
+How do you configure series through echarts-for-react?
+Why use visx for a custom SVG chart?
+What controls the dimensions of a responsive Nivo chart?

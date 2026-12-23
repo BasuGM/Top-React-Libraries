@@ -1,0 +1,602 @@
+{
+  "next-js": {
+    "summary": "Build route-based React applications with server rendering or static generation.",
+    "limit": "Static output cannot run request-time server logic.",
+    "topic": "Server Components",
+    "code": "generateStaticParams()"
+  },
+  "redux-toolkit": {
+    "summary": "Manage shared client state with slices, actions and middleware.",
+    "limit": "A central store adds ceremony for local form state.",
+    "topic": "createSlice",
+    "code": "createSlice({name:'cart',initialState:0,reducers:{add:n=>n+1}})"
+  },
+  "tanstack-query": {
+    "summary": "Cache remote data and coordinate background fetching across components.",
+    "limit": "A cache cannot resolve conflicting writes on its own.",
+    "topic": "query keys",
+    "code": "useQuery({queryKey:['issues',id],queryFn:()=>fetchIssues(id)})"
+  },
+  "react-router-dom": {
+    "summary": "Map browser URLs to nested views and navigation history.",
+    "limit": "History routing depends on host support for direct links.",
+    "topic": "nested routes",
+    "code": "<Route path=\"orders/:id\" element={<Order/>}/>"
+  },
+  "react-hook-form": {
+    "summary": "Collect form values and validate individual fields with subscriptions.",
+    "limit": "Controlled third-party widgets may need adapters.",
+    "topic": "register",
+    "code": "<input {...register('email',{required:true})}/>"
+  },
+  "react-testing-library": {
+    "summary": "Test rendered interfaces through accessible user-facing queries.",
+    "limit": "DOM tests cannot verify pixel layout.",
+    "topic": "role queries",
+    "code": "screen.getByRole('button',{name:'Save'})"
+  },
+  "axios": {
+    "summary": "Send HTTP requests through a configurable client with interceptors.",
+    "limit": "Retry and response caching policies remain application concerns.",
+    "topic": "interceptors",
+    "code": "axios.get('/users',{signal})"
+  },
+  "react-redux": {
+    "summary": "Subscribe React components to a Redux store.",
+    "limit": "Unstable selectors can invalidate otherwise unchanged views.",
+    "topic": "Provider",
+    "code": "useSelector(state=>state.cart.total)"
+  },
+  "tailwind-css": {
+    "summary": "Compose responsive interfaces from utility classes.",
+    "limit": "Source detection needs complete class names.",
+    "topic": "utility classes",
+    "code": "<div className=\"grid gap-4 md:grid-cols-2\"/>"
+  },
+  "jest": {
+    "summary": "Run JavaScript tests with assertions, mocks and controlled timers.",
+    "limit": "Browser layout needs a real browser.",
+    "topic": "mock functions",
+    "code": "jest.fn().mockResolvedValue(42)"
+  },
+  "zustand": {
+    "summary": "Share a small external store through selector hooks.",
+    "limit": "Large stores still need clear ownership and selector discipline.",
+    "topic": "store selectors",
+    "code": "create(set=>({n:0,inc:()=>set(s=>({n:s.n+1}))}))"
+  },
+  "zod": {
+    "summary": "Parse untrusted values into typed application data.",
+    "limit": "Synchronous parsing cannot run asynchronous refinements.",
+    "topic": "runtime schemas",
+    "code": "z.string().email().safeParse(input)"
+  },
+  "material-ui": {
+    "summary": "Build themed interfaces with Material Design components.",
+    "limit": "Deep visual departures can require extensive theme overrides.",
+    "topic": "ThemeProvider",
+    "code": "<Button variant=\"contained\">Save</Button>"
+  },
+  "vitest": {
+    "summary": "Run unit and component tests using Vite’s transformation pipeline.",
+    "limit": "A simulated DOM cannot guarantee browser behaviour.",
+    "topic": "vi.spyOn",
+    "code": "vi.spyOn(api,'load')"
+  },
+  "playwright": {
+    "summary": "Automate end-to-end journeys in multiple browser engines.",
+    "limit": "Parallel tests require independent server data.",
+    "topic": "locators",
+    "code": "await page.getByRole('button',{name:'Pay'}).click()"
+  },
+  "tanstack-table": {
+    "summary": "Model sorting, filtering and pagination for a custom data table.",
+    "limit": "You own markup, accessibility and virtualization.",
+    "topic": "headless tables",
+    "code": "table.getRowModel().rows"
+  },
+  "apollo-client": {
+    "summary": "Query GraphQL and synchronize entities across cached results.",
+    "limit": "Normalization relies on reliable identifiers.",
+    "topic": "normalized caching",
+    "code": "useQuery(GET_PRODUCTS)"
+  },
+  "react-error-boundary": {
+    "summary": "Isolate rendering failures with recoverable fallback UI.",
+    "limit": "Event handlers need their own error handling.",
+    "topic": "error boundaries",
+    "code": "<ErrorBoundary fallback={<Failure/>}><Panel/></ErrorBoundary>"
+  },
+  "testing-library-user-event": {
+    "summary": "Simulate keyboard, pointer and form interactions in DOM tests.",
+    "limit": "Simulated events have no real browser layout.",
+    "topic": "user simulation",
+    "code": "await user.type(field,'Ada')"
+  },
+  "swr": {
+    "summary": "Serve cached results while refreshing remote resources.",
+    "limit": "Sensitive data needs account-specific cache boundaries.",
+    "topic": "revalidation",
+    "code": "useSWR('/profile',fetcher)"
+  },
+  "clsx": {
+    "summary": "Join conditional strings into a class name.",
+    "limit": "CSS conflicts survive concatenation.",
+    "topic": "conditional classes",
+    "code": "clsx('btn',{disabled})"
+  },
+  "styled-components": {
+    "summary": "Define scoped styles alongside React components.",
+    "limit": "Highly variable props can generate excessive CSS.",
+    "topic": "tagged templates",
+    "code": "styled.div`color: var(--ink);`"
+  },
+  "yup": {
+    "summary": "Cast and validate object schemas with composable rules.",
+    "limit": "Implicit casting can conceal an invalid input type.",
+    "topic": "schema casting",
+    "code": "yup.number().min(18)"
+  },
+  "formik": {
+    "summary": "Coordinate controlled fields, validation and submission.",
+    "limit": "Large forms can rerender frequently on input.",
+    "topic": "form state",
+    "code": "useFormik({initialValues:{name:''},onSubmit})"
+  },
+  "immer": {
+    "summary": "Write immutable updates with draft mutations.",
+    "limit": "Draft references must stay inside the recipe.",
+    "topic": "produce",
+    "code": "produce(items,d=>{d.push(item)})"
+  },
+  "react-window": {
+    "summary": "Render a moving window of rows or cells for large datasets.",
+    "limit": "Dynamic sizing needs more work than fixed rows.",
+    "topic": "windowing",
+    "code": "<List rowComponent={Row} rowCount={1000} rowHeight={40} rowProps={{}}/>"
+  },
+  "cypress": {
+    "summary": "Test application flows with retryable browser commands.",
+    "limit": "Commands run through a queue rather than ordinary promises.",
+    "topic": "retryable queries",
+    "code": "cy.get('button').should('be.visible')"
+  },
+  "mock-service-worker": {
+    "summary": "Mock network responses in development and tests.",
+    "limit": "Mock handlers can drift from real contracts.",
+    "topic": "request handlers",
+    "code": "http.get('/api',()=>HttpResponse.json([]))"
+  },
+  "storybook": {
+    "summary": "Develop UI states independently in a component workshop.",
+    "limit": "Stories need representative data and providers.",
+    "topic": "component stories",
+    "code": "export const Empty={args:{items:[]}}"
+  },
+  "date-fns": {
+    "summary": "Compute and format dates through individual functions.",
+    "limit": "Local date calculations depend on time zone.",
+    "topic": "calendar arithmetic",
+    "code": "addDays(today,1)"
+  },
+  "ant-design": {
+    "summary": "Assemble data-heavy business interfaces with integrated forms and tables.",
+    "limit": "Default conventions can be expensive to restyle.",
+    "topic": "Form.Item",
+    "code": "<Form.Item name=\"email\"><Input/></Form.Item>"
+  },
+  "radix-ui": {
+    "summary": "Compose accessible dialogs, menus and overlays from unstyled parts.",
+    "limit": "Custom triggers must preserve focus and semantics.",
+    "topic": "asChild",
+    "code": "<Dialog.Trigger asChild><button>Open</button></Dialog.Trigger>"
+  },
+  "motion": {
+    "summary": "Animate React layouts, gestures and entry or exit states.",
+    "limit": "Exit sequencing depends on stable child identities.",
+    "topic": "motion components",
+    "code": "<motion.div animate={{opacity:1}}/>"
+  },
+  "recharts": {
+    "summary": "Compose charts from React components and SVG marks.",
+    "limit": "Thousands of SVG elements can slow interaction.",
+    "topic": "data keys",
+    "code": "<Line dataKey=\"sales\"/>"
+  },
+  "lodash-es": {
+    "summary": "Import collection and function utilities as ES modules.",
+    "limit": "Tree shaking depends on the consuming build.",
+    "topic": "debounce",
+    "code": "debounce(search,250)"
+  },
+  "hook-form-resolvers": {
+    "summary": "Connect schema validators to React Hook Form.",
+    "limit": "Input and transformed output types can differ.",
+    "topic": "schema resolvers",
+    "code": "zodResolver(schema)"
+  },
+  "socket-io-client": {
+    "summary": "Exchange real-time events with a Socket.IO server.",
+    "limit": "The protocol requires a compatible server.",
+    "topic": "event acknowledgements",
+    "code": "socket.emit('chat',message,ack)"
+  },
+  "react-i18next": {
+    "summary": "Localize React components with translation resources and namespaces.",
+    "limit": "Lazy resources require a readiness or Suspense strategy.",
+    "topic": "translation namespaces",
+    "code": "useTranslation('billing')"
+  },
+  "sentry-for-react": {
+    "summary": "Capture production exceptions with React component context.",
+    "limit": "Privacy and sampling need explicit configuration.",
+    "topic": "error capture",
+    "code": "Sentry.captureException(error)"
+  },
+  "sass": {
+    "summary": "Compile Sass modules, variables and mixins to CSS.",
+    "limit": "Compile-time variables cannot respond to runtime state.",
+    "topic": "Sass modules",
+    "code": "@use 'tokens';"
+  },
+  "tanstack-virtual": {
+    "summary": "Calculate virtual positions for custom scrolling interfaces.",
+    "limit": "You own measurement and positioning.",
+    "topic": "virtual items",
+    "code": "virtualizer.getVirtualItems()"
+  },
+  "ag-grid-react": {
+    "summary": "Render interactive data grids with built-in column behaviour.",
+    "limit": "Some advanced features require an enterprise licence.",
+    "topic": "column definitions",
+    "code": "<AgGridReact rowData={rows} columnDefs={columns}/>"
+  },
+  "d3": {
+    "summary": "Transform data into scales, shapes and visual encodings.",
+    "limit": "Imperative DOM mutations can conflict with React.",
+    "topic": "scales",
+    "code": "scaleLinear().domain([0,100]).range([0,400])"
+  },
+  "react-select": {
+    "summary": "Build searchable single and multi-select inputs.",
+    "limit": "Remote options require stable identity and request handling.",
+    "topic": "option identity",
+    "code": "<Select options={cities} isMulti/>"
+  },
+  "mantine": {
+    "summary": "Build themed forms, overlays and layouts with component primitives.",
+    "limit": "Portals can escape locally scoped styles.",
+    "topic": "MantineProvider",
+    "code": "<MantineProvider theme={theme}>{children}</MantineProvider>"
+  },
+  "tailwind-merge": {
+    "summary": "Resolve overlapping Tailwind utility classes.",
+    "limit": "Custom utilities need matching conflict rules.",
+    "topic": "utility merging",
+    "code": "twMerge('p-2','p-4')"
+  },
+  "class-variance-authority": {
+    "summary": "Map component variants to reusable class recipes.",
+    "limit": "Generated classes still follow CSS cascade rules.",
+    "topic": "variant recipes",
+    "code": "cva('button',{variants:{size:{sm:'p-1'}}})"
+  },
+  "redux-persist": {
+    "summary": "Restore selected Redux state between browser sessions.",
+    "limit": "Stored data needs migration across schema changes.",
+    "topic": "rehydration",
+    "code": "persistReducer(config,reducer)"
+  },
+  "jotai": {
+    "summary": "Compose reactive state from small independent atoms.",
+    "limit": "Recreating atom definitions can reset subscriptions.",
+    "topic": "primitive atoms",
+    "code": "atom(get=>get(count)*2)"
+  },
+  "day-js": {
+    "summary": "Parse, manipulate and format dates with a chainable API.",
+    "limit": "Special formats and zones require plugins.",
+    "topic": "immutable dates",
+    "code": "dayjs().add(1,'day')"
+  },
+  "lucide-react": {
+    "summary": "Render customizable outline icons as SVG components.",
+    "limit": "Icons alone rarely convey an accessible control name.",
+    "topic": "SVG icon components",
+    "code": "<Search size={18}/>"
+  },
+  "chakra-ui": {
+    "summary": "Style reusable components with theme tokens and recipes.",
+    "limit": "Version changes can affect provider and recipe configuration.",
+    "topic": "Chakra recipes",
+    "code": "<Button colorPalette=\"blue\">Save</Button>"
+  },
+  "next-js-bundle-analyzer": {
+    "summary": "Trace dependencies contributing to Next.js webpack bundles.",
+    "limit": "Bundle area alone does not measure execution time.",
+    "topic": "bundle treemaps",
+    "code": "withBundleAnalyzer(nextConfig)"
+  },
+  "emotion": {
+    "summary": "Generate scoped styles from CSS strings or objects.",
+    "limit": "Server rendering requires consistent cache configuration.",
+    "topic": "css props",
+    "code": "css({color:'navy'})"
+  },
+  "gsap": {
+    "summary": "Sequence precise animation timelines across multiple targets.",
+    "limit": "Imperative animation lifecycles need cleanup.",
+    "topic": "timelines",
+    "code": "gsap.to(node,{x:100})"
+  },
+  "dnd-kit": {
+    "summary": "Build sortable and draggable interfaces with configurable sensors.",
+    "limit": "Keyboard interactions need an explicit strategy.",
+    "topic": "drag sensors",
+    "code": "<DndContext onDragEnd={move}>{items}</DndContext>"
+  },
+  "three-js": {
+    "summary": "Render interactive 3D scenes through cameras, meshes and materials.",
+    "limit": "GPU resources require explicit lifecycle management.",
+    "topic": "scene graphs",
+    "code": "new THREE.Mesh(geometry,material)"
+  },
+  "react-three-fiber": {
+    "summary": "Describe Three.js scenes through React components.",
+    "limit": "Per-frame React state updates can exhaust the frame budget.",
+    "topic": "declarative scenes",
+    "code": "<Canvas><mesh><boxGeometry /></mesh></Canvas>"
+  },
+  "tanstack-router": {
+    "summary": "Model routes, params and search state with TypeScript inference.",
+    "limit": "Runtime URL validation remains necessary.",
+    "topic": "typed search params",
+    "code": "Route.useSearch()"
+  },
+  "react-intersection-observer": {
+    "summary": "Observe visibility relative to a viewport or scroll container.",
+    "limit": "Intersection does not guarantee a user saw an element.",
+    "topic": "visibility observers",
+    "code": "useInView({rootMargin:'200px'})"
+  },
+  "graphql-request": {
+    "summary": "Execute GraphQL documents with a lightweight HTTP client.",
+    "limit": "Normalized caching is outside its scope.",
+    "topic": "GraphQLClient",
+    "code": "client.request(document,{id})"
+  },
+  "trpc-react-query": {
+    "summary": "Consume typed tRPC procedures through React Query hooks.",
+    "limit": "The client and server must share compatible types.",
+    "topic": "typed procedures",
+    "code": "trpc.post.byId.useQuery({id})"
+  },
+  "headless-ui": {
+    "summary": "Style accessible menus, dialogs and selection controls from scratch.",
+    "limit": "Custom elements must forward accessibility attributes.",
+    "topic": "uncontrolled primitives",
+    "code": "<MenuButton>Actions</MenuButton>"
+  },
+  "react-aria-components": {
+    "summary": "Compose accessible controls with keyboard and touch behaviour.",
+    "limit": "Complex collections require stable keys and text labels.",
+    "topic": "collection keys",
+    "code": "<Button onPress={save}>Save</Button>"
+  },
+  "classnames": {
+    "summary": "Combine dynamic CSS class names using strings and object conditions.",
+    "limit": "The default build does not remove duplicates.",
+    "topic": "class maps",
+    "code": "classNames('tab',{active})"
+  },
+  "react-daypicker": {
+    "summary": "Render selectable days, ranges and custom calendars.",
+    "limit": "Business rules must also be checked on submission.",
+    "topic": "selection modes",
+    "code": "<DayPicker mode=\"single\" selected={date} onSelect={setDate}/>"
+  },
+  "react-datepicker": {
+    "summary": "Collect dates or times through a controlled calendar input.",
+    "limit": "A Date object does not encode a date-only business rule.",
+    "topic": "controlled dates",
+    "code": "<DatePicker selected={date} onChange={setDate}/>"
+  },
+  "mobx": {
+    "summary": "Derive UI from tracked observable state changes.",
+    "limit": "Reads outside tracked functions are invisible to observers.",
+    "topic": "observable state",
+    "code": "makeAutoObservable(this)"
+  },
+  "xstate": {
+    "summary": "Model workflows as explicit states, events and actors.",
+    "limit": "Simple toggles rarely justify a full machine.",
+    "topic": "state machines",
+    "code": "createActor(machine).start()"
+  },
+  "react-chart-js-2": {
+    "summary": "Render Chart.js charts through React components.",
+    "limit": "Canvas content needs a textual alternative.",
+    "topic": "Chart.js wrappers",
+    "code": "<Line data={data}/>"
+  },
+  "react-flow": {
+    "summary": "Build node editors with draggable nodes and connected edges.",
+    "limit": "Broad subscriptions can make dragging expensive.",
+    "topic": "controlled graphs",
+    "code": "<ReactFlow nodes={nodes} edges={edges}/>"
+  },
+  "react-virtuoso": {
+    "summary": "Virtualize lists and feeds with automatic item measurement.",
+    "limit": "Prepending data requires careful anchoring.",
+    "topic": "automatic measurement",
+    "code": "<Virtuoso data={items} itemContent={renderItem}/>"
+  },
+  "react-icons": {
+    "summary": "Access several icon families through a consistent component API.",
+    "limit": "Dynamic namespace imports can increase bundle size.",
+    "topic": "icon packs",
+    "code": "<FaGithub size={20}/>"
+  },
+  "react-dropzone": {
+    "summary": "Capture files with a drop target and native file picker.",
+    "limit": "Accepted files still require validation and upload.",
+    "topic": "file acceptance",
+    "code": "useDropzone({maxFiles:3})"
+  },
+  "react-markdown": {
+    "summary": "Render Markdown as a React element tree.",
+    "limit": "Unsafe plugins can reintroduce untrusted HTML.",
+    "topic": "Markdown rendering",
+    "code": "<Markdown>{post}</Markdown>"
+  },
+  "sonner": {
+    "summary": "Show application notifications through a shared toast host.",
+    "limit": "Transient messages should not carry critical instructions alone.",
+    "topic": "toast hosts",
+    "code": "toast.success('Saved')"
+  },
+  "react-hot-toast": {
+    "summary": "Update asynchronous toast notifications across operation states.",
+    "limit": "Unresolved promises can leave loading indicators open.",
+    "topic": "toast updates",
+    "code": "toast.loading('Uploading')"
+  },
+  "react-dnd": {
+    "summary": "Model drag sources and drop targets across configurable backends.",
+    "limit": "Touch support depends on the chosen backend.",
+    "topic": "drag backends",
+    "code": "useDrop(()=>({accept:'CARD',drop:move}))"
+  },
+  "react-spring": {
+    "summary": "Animate values through spring physics.",
+    "limit": "Continuous motion needs reduced-motion handling.",
+    "topic": "spring values",
+    "code": "useSpring({opacity:visible?1:0})"
+  },
+  "embla-carousel": {
+    "summary": "Build touch carousels around scroll snap positions.",
+    "limit": "Navigation controls and accessible labels remain application work.",
+    "topic": "scroll snaps",
+    "code": "emblaApi.scrollNext()"
+  },
+  "lottie-react": {
+    "summary": "Play exported vector animations in React.",
+    "limit": "Large compositions can consume substantial CPU time.",
+    "topic": "animation data",
+    "code": "<Lottie animationData={data} loop={false}/>"
+  },
+  "react-bootstrap": {
+    "summary": "Use Bootstrap styling with React-managed interactions.",
+    "limit": "A matching Bootstrap stylesheet is required.",
+    "topic": "Bootstrap components",
+    "code": "<Button variant=\"primary\">Save</Button>"
+  },
+  "primereact": {
+    "summary": "Assemble business applications with rich themed widgets.",
+    "limit": "Major versions differ in styling and composition.",
+    "topic": "unstyled components",
+    "code": "<Button label=\"Save\"/>"
+  },
+  "heroui": {
+    "summary": "Compose accessible controls with a customizable visual theme.",
+    "limit": "Setup differs between major versions.",
+    "topic": "HeroUI v3 setup",
+    "code": "<Button>Save</Button>"
+  },
+  "ky": {
+    "summary": "Send fetch requests with convenience methods and retry policies.",
+    "limit": "Automatic retries must respect write semantics.",
+    "topic": "HTTP shortcuts",
+    "code": "ky.get('/api/users').json()"
+  },
+  "urql": {
+    "summary": "Compose GraphQL caching and transport with exchanges.",
+    "limit": "Normalized caching needs additional configuration.",
+    "topic": "exchanges",
+    "code": "useQuery({query:Todos})"
+  },
+  "react-use-websocket": {
+    "summary": "Expose WebSocket messages and connection status through hooks.",
+    "limit": "Reliable replay requires server cooperation.",
+    "topic": "shared sockets",
+    "code": "useWebSocket(url,{share:true})"
+  },
+  "valtio": {
+    "summary": "Read reactive snapshots of mutable proxy state.",
+    "limit": "Holding obsolete child proxies can produce stale reads.",
+    "topic": "proxy snapshots",
+    "code": "useSnapshot(state)"
+  },
+  "legend-state": {
+    "summary": "Track nested observable state and synchronize local changes.",
+    "limit": "Distributed conflicts require application-level decisions.",
+    "topic": "observable paths",
+    "code": "observable({count:0})"
+  },
+  "vanilla-extract": {
+    "summary": "Generate static CSS from typed style modules.",
+    "limit": "Runtime values need variables or predefined variants.",
+    "topic": "static CSS extraction",
+    "code": "style({display:'grid'})"
+  },
+  "tailwind-variants": {
+    "summary": "Coordinate utility variants across multiple component slots.",
+    "limit": "Utility extraction must include shared recipe sources.",
+    "topic": "variant slots",
+    "code": "tv({base:'rounded-full'})"
+  },
+  "tanstack-form": {
+    "summary": "Subscribe to typed form fields and validation metadata.",
+    "limit": "Async checks can race with later edits.",
+    "topic": "field subscriptions",
+    "code": "form.handleSubmit()"
+  },
+  "react-number-format": {
+    "summary": "Format numeric input while preserving unformatted values.",
+    "limit": "Formatting does not provide exact financial arithmetic.",
+    "topic": "numeric formatting",
+    "code": "<NumericFormat thousandSeparator />"
+  },
+  "react-transition-group": {
+    "summary": "Coordinate enter and exit phases with component mounting.",
+    "limit": "You must supply the actual visual transitions.",
+    "topic": "transition states",
+    "code": "<Transition in={open} timeout={200}>{render}</Transition>"
+  },
+  "use-gesture": {
+    "summary": "Map pointer gestures to drag, pinch and movement values.",
+    "limit": "Native scrolling competes with touch gestures.",
+    "topic": "gesture offsets",
+    "code": "useDrag(({offset})=>move(offset))"
+  },
+  "lenis": {
+    "summary": "Interpolate scroll movement for controlled visual effects.",
+    "limit": "Custom scrolling can interfere with accessibility.",
+    "topic": "scroll interpolation",
+    "code": "new Lenis({autoRaf:true})"
+  },
+  "drei": {
+    "summary": "Add reusable controls, loaders and helpers to Fiber scenes.",
+    "limit": "Cached objects can share resources unexpectedly.",
+    "topic": "scene helpers",
+    "code": "useGLTF('/model.glb')"
+  },
+  "echarts-for-react": {
+    "summary": "Display ECharts configurations through React.",
+    "limit": "Hidden containers require a later resize.",
+    "topic": "chart options",
+    "code": "<ReactECharts option={option}/>"
+  },
+  "visx": {
+    "summary": "Build bespoke visualizations with React and low-level primitives.",
+    "limit": "You implement scales, layout and interactions.",
+    "topic": "visual primitives",
+    "code": "<Group left={margin.left}>{marks}</Group>"
+  },
+  "nivo": {
+    "summary": "Render responsive charts with shared Nivo infrastructure.",
+    "limit": "Individual chart types require their own packages.",
+    "topic": "responsive charts",
+    "code": "<ResponsiveBar data={data} keys={keys} indexBy=\"id\"/>"
+  }
+}

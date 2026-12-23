@@ -1,0 +1,314 @@
+{
+  "1": [
+    "https://nextjs.org/docs/app/getting-started/server-and-client-components",
+    "https://nextjs.org/docs/app/api-reference/directives/use-client",
+    "https://nextjs.org/docs/app/guides/static-exports"
+  ],
+  "2": [
+    "https://redux-toolkit.js.org/api/createSlice",
+    "https://redux-toolkit.js.org/usage/immer-reducers",
+    "https://redux-toolkit.js.org/api/createAsyncThunk"
+  ],
+  "3": [
+    "https://tanstack.com/query/latest/docs/framework/react/guides/query-keys",
+    "https://tanstack.com/query/latest/docs/framework/react/guides/important-defaults",
+    "https://tanstack.com/query/latest/docs/framework/react/guides/optimistic-updates"
+  ],
+  "4": [
+    "https://reactrouter.com/start/declarative/routing"
+  ],
+  "5": [
+    "https://react-hook-form.com/docs/useform/register",
+    "https://react-hook-form.com/docs/useform",
+    "https://react-hook-form.com/docs/useform/reset"
+  ],
+  "6": [
+    "https://testing-library.com/docs/queries/about/",
+    "https://testing-library.com/docs/queries/about/"
+  ],
+  "7": [
+    "https://axios-http.com/docs/interceptors",
+    "https://axios-http.com/docs/cancellation",
+    "https://axios-http.com/docs/interceptors"
+  ],
+  "8": [
+    "https://react-redux.js.org/api/provider",
+    "https://react-redux.js.org/api/hooks",
+    "https://react-redux.js.org/api/hooks"
+  ],
+  "9": [
+    null,
+    null,
+    "https://tailwindcss.com/docs/detecting-classes-in-source-files"
+  ],
+  "10": [
+    "https://jestjs.io/docs/jest-object",
+    "https://jestjs.io/docs/jest-object",
+    "https://jestjs.io/docs/timer-mocks.html"
+  ],
+  "11": [
+    "https://zustand.docs.pmnd.rs/learn/guides/immutable-state-and-merging",
+    "https://zustand.docs.pmnd.rs/learn/guides/immutable-state-and-merging",
+    "https://zustand.docs.pmnd.rs/learn/guides/nextjs"
+  ],
+  "12": [
+    "https://zod.dev/basics",
+    "https://zod.dev/basics",
+    "https://zod.dev/basics"
+  ],
+  "13": [
+    "https://mui.com/material-ui/customization/theming/"
+  ],
+  "14": [
+    "https://vitest.dev/api/vi",
+    "https://vitest.dev/api/vi",
+    "https://vitest.dev/api/vi"
+  ],
+  "15": [
+    null,
+    null,
+    "https://playwright.dev/docs/browser-contexts"
+  ],
+  "16": [
+    "https://tanstack.com/table/latest/docs/overview",
+    "https://tanstack.com/table/latest/docs/guide/tables",
+    "https://tanstack.com/table/latest/docs/framework/react/guide/sorting"
+  ],
+  "17": [
+    "https://www.apollographql.com/docs/react/caching/overview",
+    null,
+    "https://www.apollographql.com/docs/react/caching/overview"
+  ],
+  "19": [
+    "https://testing-library.com/docs/user-event/intro/",
+    "https://testing-library.com/docs/user-event/setup/",
+    "https://testing-library.com/docs/user-event/options/"
+  ],
+  "20": [
+    "https://swr.vercel.app/docs/revalidation",
+    null,
+    "https://swr.vercel.app/docs/advanced/cache"
+  ],
+  "22": [
+    "https://styled-components.com/docs/basics"
+  ],
+  "24": [
+    "https://formik.org/docs/api/formik",
+    "https://formik.org/docs/api/formik",
+    "https://formik.org/docs/api/formik"
+  ],
+  "25": [
+    "https://immerjs.github.io/immer/produce",
+    "https://immerjs.github.io/immer/produce",
+    "https://immerjs.github.io/immer/return"
+  ],
+  "26": [
+    "https://react-window.vercel.app/list/props",
+    "https://react-window.vercel.app/list/props",
+    "https://react-window.vercel.app/list/props"
+  ],
+  "27": [
+    "https://docs.cypress.io/app/core-concepts/retry-ability",
+    "https://docs.cypress.io/app/core-concepts/retry-ability",
+    "https://docs.cypress.io/api/commands/intercept"
+  ],
+  "28": [
+    "https://mswjs.io/docs/quick-start",
+    null,
+    "https://mswjs.io/guides/best-practices/network-behavior-overrides"
+  ],
+  "29": [
+    null,
+    null,
+    "https://storybook.js.org/docs/writing-tests/visual-testing"
+  ],
+  "31": [
+    "https://ant.design/components/form/",
+    "https://ant.design/components/form/",
+    "https://ant.design/components/form/"
+  ],
+  "32": [
+    "https://www.radix-ui.com/primitives/docs/guides/composition",
+    "https://www.radix-ui.com/primitives/docs/guides/composition",
+    "https://www.radix-ui.com/primitives/docs/components/dialog"
+  ],
+  "33": [
+    null,
+    null,
+    "https://motion.dev/docs/react-layout-animations"
+  ],
+  "36": [
+    "https://github.com/react-hook-form/resolvers/blob/master/README.md",
+    "https://github.com/react-hook-form/resolvers/blob/master/README.md",
+    "https://github.com/react-hook-form/resolvers/blob/master/README.md"
+  ],
+  "37": [
+    null,
+    null,
+    "https://socket.io/docs/v4/delivery-guarantees/"
+  ],
+  "38": [
+    "https://react.i18next.com/latest/usetranslation-hook",
+    "https://react.i18next.com/latest/trans-component",
+    "https://react.i18next.com/latest/ssr"
+  ],
+  "40": [
+    "https://sass-lang.com/documentation/at-rules/use/",
+    "https://sass-lang.com/documentation/at-rules/use/",
+    "https://sass-lang.com/documentation/at-rules/use/"
+  ],
+  "41": [
+    "https://tanstack.com/virtual/latest/docs/api/virtualizer?from=reactVirtualV2",
+    "https://tanstack.com/virtual/latest/docs/api/virtualizer?from=reactVirtualV2",
+    "https://tanstack.com/virtual/latest/docs/chat"
+  ],
+  "42": [
+    "https://www.ag-grid.com/react-data-grid/column-updating-definitions/",
+    null,
+    "https://www.ag-grid.com/react-data-grid/data-update-row-data/"
+  ],
+  "43": [
+    "https://d3js.org/d3-scale"
+  ],
+  "44": [
+    "https://react-select.com/props",
+    "https://react-select.com/props",
+    "https://react-select.com/async"
+  ],
+  "45": [
+    null,
+    null,
+    "https://help.mantine.dev/q/color-scheme-flickering"
+  ],
+  "51": [
+    "https://lucide.dev/guide/react/getting-started",
+    "https://lucide.dev/guide/react/getting-started",
+    "https://lucide.dev/guide/react/getting-started"
+  ],
+  "52": [
+    "https://chakra-ui.com/docs/theming/recipes",
+    "https://chakra-ui.com/docs/theming/customization/colors"
+  ],
+  "54": [
+    "https://emotion.sh/docs/css-prop",
+    "https://emotion.sh/docs/css-prop"
+  ],
+  "55": [
+    "https://gsap.com/docs/v3/GSAP/Timeline/",
+    "https://gsap.com/docs/v3/GSAP/Timeline/",
+    "https://gsap.com/docs/v3/GSAP/gsap.context%28%29/"
+  ],
+  "57": [
+    null,
+    null,
+    "https://threejs.org/manual/pages/how-to-dispose-of-objects.html"
+  ],
+  "58": [
+    "https://r3f.docs.pmnd.rs/tutorials/how-it-works",
+    "https://r3f.docs.pmnd.rs/api/hooks",
+    "https://r3f.docs.pmnd.rs/advanced/scaling-performance"
+  ],
+  "59": [
+    "https://tanstack.com/router/latest/docs/guide/search-params",
+    "https://tanstack.com/router/latest/docs/guide/data-loading",
+    "https://tanstack.com/router/latest/docs/guide/data-loading"
+  ],
+  "62": [
+    "https://trpc.io/docs/client/react/setup",
+    null,
+    "https://trpc.io/docs/client/react/useUtils"
+  ],
+  "64": [
+    "https://react-spectrum.adobe.com/v3/collections.html",
+    null,
+    "https://react-spectrum.adobe.com/selection?component=ListView"
+  ],
+  "66": [
+    "https://daypicker.dev/selections/selection-modes",
+    null,
+    "https://daypicker.dev/v9/selections/range-mode"
+  ],
+  "68": [
+    "https://mobx.js.org/understanding-reactivity.html",
+    "https://mobx.js.org/computeds.html",
+    "https://mobx.js.org/understanding-reactivity.html"
+  ],
+  "69": [
+    "https://stately.ai/docs/transitions",
+    "https://stately.ai/docs/guards",
+    "https://stately.ai/docs/invoke"
+  ],
+  "70": [
+    null,
+    "https://react-chartjs-2.js.org/docs/migration-to-v4/",
+    "https://react-chartjs-2.js.org/docs/working-with-datasets/"
+  ],
+  "71": [
+    null,
+    null,
+    "https://reactflow.dev/learn/advanced-use/performance"
+  ],
+  "72": [
+    "https://virtuoso.dev/react-virtuoso/virtuoso/auto-resizing/",
+    "https://virtuoso.dev/react-virtuoso/",
+    "https://virtuoso.dev/react-virtuoso/troubleshooting/"
+  ],
+  "76": [
+    "https://sonner.emilkowal.ski/toaster",
+    "https://sonner.emilkowal.ski/toast",
+    "https://sonner.emilkowal.ski/toast"
+  ],
+  "78": [
+    "https://react-dnd.github.io/react-dnd/docs/overview/",
+    null,
+    "https://react-dnd.github.io/react-dnd/docs/api/drop-target-monitor/"
+  ],
+  "80": [
+    "https://www.embla-carousel.com/docs/guides/how-embla-carousel-works",
+    "https://www.embla-carousel.com/docs/api/methods",
+    "https://www.embla-carousel.com/docs/api/methods"
+  ],
+  "82": [
+    null,
+    null,
+    "https://react-bootstrap.github.io/docs/components/dropdowns/"
+  ],
+  "83": [
+    "https://primereact.dev/docs/styled/guides/theming/unstyled",
+    null,
+    "https://primereact.dev/docs/primitive/components/datatable"
+  ],
+  "84": [
+    "https://heroui.com/en/docs/react/getting-started/frameworks",
+    "https://heroui.com/en/docs/react/getting-started/frameworks",
+    "https://heroui.com/en/docs/react/getting-started/frameworks"
+  ],
+  "86": [
+    "https://urql.dev/docs/architecture/",
+    null,
+    "https://urql.dev/docs/graphcache/cache-updates/"
+  ],
+  "92": [
+    "https://tanstack.com/form/latest/docs/framework/react/guides/reactivity"
+  ],
+  "93": [
+    "https://s-yadav.github.io/react-number-format/docs/numeric_format/",
+    "https://s-yadav.github.io/react-number-format/docs/quirks/",
+    "https://s-yadav.github.io/react-number-format/docs/quirks/"
+  ],
+  "95": [
+    "https://use-gesture.netlify.app/docs/state/",
+    "https://use-gesture.netlify.app/docs/state/",
+    "https://use-gesture.netlify.app/docs/extras/"
+  ],
+  "97": [
+    "https://drei.docs.pmnd.rs/",
+    "https://drei.docs.pmnd.rs/loaders/gltf-use-gltf",
+    "https://drei.docs.pmnd.rs/abstractions/clone"
+  ],
+  "100": [
+    "https://nivo.rocks/bar/",
+    null,
+    "https://nivo.rocks/bar/canvas/"
+  ]
+}

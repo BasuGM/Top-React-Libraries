@@ -1,0 +1,100 @@
+Build route-based React applications with server rendering or static generation.|Static output cannot run request-time server logic.
+Manage shared client state with slices, actions and middleware.|A central store adds ceremony for local form state.
+Cache remote data and coordinate background fetching across components.|A cache cannot resolve conflicting writes on its own.
+Map browser URLs to nested views and navigation history.|History routing depends on host support for direct links.
+Collect form values and validate individual fields with subscriptions.|Controlled third-party widgets may need adapters.
+Test rendered interfaces through accessible user-facing queries.|DOM tests cannot verify pixel layout.
+Send HTTP requests through a configurable client with interceptors.|Retry and response caching policies remain application concerns.
+Subscribe React components to a Redux store.|Unstable selectors can invalidate otherwise unchanged views.
+Compose responsive interfaces from utility classes.|Source detection needs complete class names.
+Run JavaScript tests with assertions, mocks and controlled timers.|Browser layout needs a real browser.
+Share a small external store through selector hooks.|Large stores still need clear ownership and selector discipline.
+Parse untrusted values into typed application data.|Synchronous parsing cannot run asynchronous refinements.
+Build themed interfaces with Material Design components.|Deep visual departures can require extensive theme overrides.
+Run unit and component tests using Vite’s transformation pipeline.|A simulated DOM cannot guarantee browser behaviour.
+Automate end-to-end journeys in multiple browser engines.|Parallel tests require independent server data.
+Model sorting, filtering and pagination for a custom data table.|You own markup, accessibility and virtualization.
+Query GraphQL and synchronize entities across cached results.|Normalization relies on reliable identifiers.
+Isolate rendering failures with recoverable fallback UI.|Event handlers need their own error handling.
+Simulate keyboard, pointer and form interactions in DOM tests.|Simulated events have no real browser layout.
+Serve cached results while refreshing remote resources.|Sensitive data needs account-specific cache boundaries.
+Join conditional strings into a class name.|CSS conflicts survive concatenation.
+Define scoped styles alongside React components.|Highly variable props can generate excessive CSS.
+Cast and validate object schemas with composable rules.|Implicit casting can conceal an invalid input type.
+Coordinate controlled fields, validation and submission.|Large forms can rerender frequently on input.
+Write immutable updates with draft mutations.|Draft references must stay inside the recipe.
+Render a moving window of rows or cells for large datasets.|Dynamic sizing needs more work than fixed rows.
+Test application flows with retryable browser commands.|Commands run through a queue rather than ordinary promises.
+Mock network responses in development and tests.|Mock handlers can drift from real contracts.
+Develop UI states independently in a component workshop.|Stories need representative data and providers.
+Compute and format dates through individual functions.|Local date calculations depend on time zone.
+Assemble data-heavy business interfaces with integrated forms and tables.|Default conventions can be expensive to restyle.
+Compose accessible dialogs, menus and overlays from unstyled parts.|Custom triggers must preserve focus and semantics.
+Animate React layouts, gestures and entry or exit states.|Exit sequencing depends on stable child identities.
+Compose charts from React components and SVG marks.|Thousands of SVG elements can slow interaction.
+Import collection and function utilities as ES modules.|Tree shaking depends on the consuming build.
+Connect schema validators to React Hook Form.|Input and transformed output types can differ.
+Exchange real-time events with a Socket.IO server.|The protocol requires a compatible server.
+Localize React components with translation resources and namespaces.|Lazy resources require a readiness or Suspense strategy.
+Capture production exceptions with React component context.|Privacy and sampling need explicit configuration.
+Compile Sass modules, variables and mixins to CSS.|Compile-time variables cannot respond to runtime state.
+Calculate virtual positions for custom scrolling interfaces.|You own measurement and positioning.
+Render interactive data grids with built-in column behaviour.|Some advanced features require an enterprise licence.
+Transform data into scales, shapes and visual encodings.|Imperative DOM mutations can conflict with React.
+Build searchable single and multi-select inputs.|Remote options require stable identity and request handling.
+Build themed forms, overlays and layouts with component primitives.|Portals can escape locally scoped styles.
+Resolve overlapping Tailwind utility classes.|Custom utilities need matching conflict rules.
+Map component variants to reusable class recipes.|Generated classes still follow CSS cascade rules.
+Restore selected Redux state between browser sessions.|Stored data needs migration across schema changes.
+Compose reactive state from small independent atoms.|Recreating atom definitions can reset subscriptions.
+Parse, manipulate and format dates with a chainable API.|Special formats and zones require plugins.
+Render customizable outline icons as SVG components.|Icons alone rarely convey an accessible control name.
+Style reusable components with theme tokens and recipes.|Version changes can affect provider and recipe configuration.
+Trace dependencies contributing to Next.js webpack bundles.|Bundle area alone does not measure execution time.
+Generate scoped styles from CSS strings or objects.|Server rendering requires consistent cache configuration.
+Sequence precise animation timelines across multiple targets.|Imperative animation lifecycles need cleanup.
+Build sortable and draggable interfaces with configurable sensors.|Keyboard interactions need an explicit strategy.
+Render interactive 3D scenes through cameras, meshes and materials.|GPU resources require explicit lifecycle management.
+Describe Three.js scenes through React components.|Per-frame React state updates can exhaust the frame budget.
+Model routes, params and search state with TypeScript inference.|Runtime URL validation remains necessary.
+Observe visibility relative to a viewport or scroll container.|Intersection does not guarantee a user saw an element.
+Execute GraphQL documents with a lightweight HTTP client.|Normalized caching is outside its scope.
+Consume typed tRPC procedures through React Query hooks.|The client and server must share compatible types.
+Style accessible menus, dialogs and selection controls from scratch.|Custom elements must forward accessibility attributes.
+Compose accessible controls with keyboard and touch behaviour.|Complex collections require stable keys and text labels.
+Combine dynamic CSS class names using strings and object conditions.|The default build does not remove duplicates.
+Render selectable days, ranges and custom calendars.|Business rules must also be checked on submission.
+Collect dates or times through a controlled calendar input.|A Date object does not encode a date-only business rule.
+Derive UI from tracked observable state changes.|Reads outside tracked functions are invisible to observers.
+Model workflows as explicit states, events and actors.|Simple toggles rarely justify a full machine.
+Render Chart.js charts through React components.|Canvas content needs a textual alternative.
+Build node editors with draggable nodes and connected edges.|Broad subscriptions can make dragging expensive.
+Virtualize lists and feeds with automatic item measurement.|Prepending data requires careful anchoring.
+Access several icon families through a consistent component API.|Dynamic namespace imports can increase bundle size.
+Capture files with a drop target and native file picker.|Accepted files still require validation and upload.
+Render Markdown as a React element tree.|Unsafe plugins can reintroduce untrusted HTML.
+Show application notifications through a shared toast host.|Transient messages should not carry critical instructions alone.
+Update asynchronous toast notifications across operation states.|Unresolved promises can leave loading indicators open.
+Model drag sources and drop targets across configurable backends.|Touch support depends on the chosen backend.
+Animate values through spring physics.|Continuous motion needs reduced-motion handling.
+Build touch carousels around scroll snap positions.|Navigation controls and accessible labels remain application work.
+Play exported vector animations in React.|Large compositions can consume substantial CPU time.
+Use Bootstrap styling with React-managed interactions.|A matching Bootstrap stylesheet is required.
+Assemble business applications with rich themed widgets.|Major versions differ in styling and composition.
+Compose accessible controls with a customizable visual theme.|Setup differs between major versions.
+Send fetch requests with convenience methods and retry policies.|Automatic retries must respect write semantics.
+Compose GraphQL caching and transport with exchanges.|Normalized caching needs additional configuration.
+Expose WebSocket messages and connection status through hooks.|Reliable replay requires server cooperation.
+Read reactive snapshots of mutable proxy state.|Holding obsolete child proxies can produce stale reads.
+Track nested observable state and synchronize local changes.|Distributed conflicts require application-level decisions.
+Generate static CSS from typed style modules.|Runtime values need variables or predefined variants.
+Coordinate utility variants across multiple component slots.|Utility extraction must include shared recipe sources.
+Subscribe to typed form fields and validation metadata.|Async checks can race with later edits.
+Format numeric input while preserving unformatted values.|Formatting does not provide exact financial arithmetic.
+Coordinate enter and exit phases with component mounting.|You must supply the actual visual transitions.
+Map pointer gestures to drag, pinch and movement values.|Native scrolling competes with touch gestures.
+Interpolate scroll movement for controlled visual effects.|Custom scrolling can interfere with accessibility.
+Add reusable controls, loaders and helpers to Fiber scenes.|Cached objects can share resources unexpectedly.
+Display ECharts configurations through React.|Hidden containers require a later resize.
+Build bespoke visualizations with React and low-level primitives.|You implement scales, layout and interactions.
+Render responsive charts with shared Nivo infrastructure.|Individual chart types require their own packages.

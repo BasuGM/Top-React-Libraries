@@ -1,0 +1,916 @@
+{
+  "categories": {
+    "state-management": "State Management",
+    "data-fetching-apis": "Data Fetching & APIs",
+    "ui-components": "UI Components",
+    "styling-design-systems": "Styling & Design Systems",
+    "forms-validation": "Forms & Validation",
+    "animation-interactions": "Animation & Interactions",
+    "charts-visualization-3d": "Charts, Visualization & 3D",
+    "routing-tables-performance": "Routing, Tables & Performance",
+    "testing-monitoring": "Testing & Monitoring",
+    "utilities": "Utilities"
+  },
+  "libraries": [
+    {
+      "rank": 1,
+      "slug": "next-js",
+      "name": "Next.js",
+      "package": "next",
+      "category": "routing-tables-performance",
+      "tier": 1,
+      "npm": "https://www.npmjs.com/package/next"
+    },
+    {
+      "rank": 2,
+      "slug": "redux-toolkit",
+      "name": "Redux Toolkit",
+      "package": "@reduxjs/toolkit",
+      "category": "state-management",
+      "tier": 1,
+      "npm": "https://www.npmjs.com/package/@reduxjs/toolkit"
+    },
+    {
+      "rank": 3,
+      "slug": "tanstack-query",
+      "name": "TanStack Query",
+      "package": "@tanstack/react-query",
+      "category": "data-fetching-apis",
+      "tier": 1,
+      "npm": "https://www.npmjs.com/package/@tanstack/react-query"
+    },
+    {
+      "rank": 4,
+      "slug": "react-router-dom",
+      "name": "React Router DOM",
+      "package": "react-router-dom",
+      "category": "routing-tables-performance",
+      "tier": 1,
+      "npm": "https://www.npmjs.com/package/react-router-dom"
+    },
+    {
+      "rank": 5,
+      "slug": "react-hook-form",
+      "name": "React Hook Form",
+      "package": "react-hook-form",
+      "category": "forms-validation",
+      "tier": 1,
+      "npm": "https://www.npmjs.com/package/react-hook-form"
+    },
+    {
+      "rank": 6,
+      "slug": "react-testing-library",
+      "name": "React Testing Library",
+      "package": "@testing-library/react",
+      "category": "testing-monitoring",
+      "tier": 1,
+      "npm": "https://www.npmjs.com/package/@testing-library/react"
+    },
+    {
+      "rank": 7,
+      "slug": "axios",
+      "name": "Axios",
+      "package": "axios",
+      "category": "data-fetching-apis",
+      "tier": 1,
+      "npm": "https://www.npmjs.com/package/axios"
+    },
+    {
+      "rank": 8,
+      "slug": "react-redux",
+      "name": "React Redux",
+      "package": "react-redux",
+      "category": "state-management",
+      "tier": 1,
+      "npm": "https://www.npmjs.com/package/react-redux"
+    },
+    {
+      "rank": 9,
+      "slug": "tailwind-css",
+      "name": "Tailwind CSS",
+      "package": "tailwindcss",
+      "category": "styling-design-systems",
+      "tier": 1,
+      "npm": "https://www.npmjs.com/package/tailwindcss"
+    },
+    {
+      "rank": 10,
+      "slug": "jest",
+      "name": "Jest",
+      "package": "jest",
+      "category": "testing-monitoring",
+      "tier": 1,
+      "npm": "https://www.npmjs.com/package/jest"
+    },
+    {
+      "rank": 11,
+      "slug": "zustand",
+      "name": "Zustand",
+      "package": "zustand",
+      "category": "state-management",
+      "tier": 1,
+      "npm": "https://www.npmjs.com/package/zustand"
+    },
+    {
+      "rank": 12,
+      "slug": "zod",
+      "name": "Zod",
+      "package": "zod",
+      "category": "forms-validation",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/zod"
+    },
+    {
+      "rank": 13,
+      "slug": "material-ui",
+      "name": "Material UI",
+      "package": "@mui/material",
+      "category": "ui-components",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/@mui/material"
+    },
+    {
+      "rank": 14,
+      "slug": "vitest",
+      "name": "Vitest",
+      "package": "vitest",
+      "category": "testing-monitoring",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/vitest"
+    },
+    {
+      "rank": 15,
+      "slug": "playwright",
+      "name": "Playwright",
+      "package": "@playwright/test",
+      "category": "testing-monitoring",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/@playwright/test"
+    },
+    {
+      "rank": 16,
+      "slug": "tanstack-table",
+      "name": "TanStack Table",
+      "package": "@tanstack/react-table",
+      "category": "routing-tables-performance",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/@tanstack/react-table"
+    },
+    {
+      "rank": 17,
+      "slug": "apollo-client",
+      "name": "Apollo Client",
+      "package": "@apollo/client",
+      "category": "data-fetching-apis",
+      "tier": 1,
+      "npm": "https://www.npmjs.com/package/@apollo/client"
+    },
+    {
+      "rank": 18,
+      "slug": "react-error-boundary",
+      "name": "React Error Boundary",
+      "package": "react-error-boundary",
+      "category": "routing-tables-performance",
+      "tier": 1,
+      "npm": "https://www.npmjs.com/package/react-error-boundary"
+    },
+    {
+      "rank": 19,
+      "slug": "testing-library-user-event",
+      "name": "Testing Library User Event",
+      "package": "@testing-library/user-event",
+      "category": "testing-monitoring",
+      "tier": 1,
+      "npm": "https://www.npmjs.com/package/@testing-library/user-event"
+    },
+    {
+      "rank": 20,
+      "slug": "swr",
+      "name": "SWR",
+      "package": "swr",
+      "category": "data-fetching-apis",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/swr"
+    },
+    {
+      "rank": 21,
+      "slug": "clsx",
+      "name": "clsx",
+      "package": "clsx",
+      "category": "styling-design-systems",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/clsx"
+    },
+    {
+      "rank": 22,
+      "slug": "styled-components",
+      "name": "styled-components",
+      "package": "styled-components",
+      "category": "styling-design-systems",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/styled-components"
+    },
+    {
+      "rank": 23,
+      "slug": "yup",
+      "name": "Yup",
+      "package": "yup",
+      "category": "forms-validation",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/yup"
+    },
+    {
+      "rank": 24,
+      "slug": "formik",
+      "name": "Formik",
+      "package": "formik",
+      "category": "forms-validation",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/formik"
+    },
+    {
+      "rank": 25,
+      "slug": "immer",
+      "name": "Immer",
+      "package": "immer",
+      "category": "state-management",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/immer"
+    },
+    {
+      "rank": 26,
+      "slug": "react-window",
+      "name": "React Window",
+      "package": "react-window",
+      "category": "routing-tables-performance",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/react-window"
+    },
+    {
+      "rank": 27,
+      "slug": "cypress",
+      "name": "Cypress",
+      "package": "cypress",
+      "category": "testing-monitoring",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/cypress"
+    },
+    {
+      "rank": 28,
+      "slug": "mock-service-worker",
+      "name": "Mock Service Worker",
+      "package": "msw",
+      "category": "testing-monitoring",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/msw"
+    },
+    {
+      "rank": 29,
+      "slug": "storybook",
+      "name": "Storybook",
+      "package": "storybook",
+      "category": "testing-monitoring",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/storybook"
+    },
+    {
+      "rank": 30,
+      "slug": "date-fns",
+      "name": "date-fns",
+      "package": "date-fns",
+      "category": "utilities",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/date-fns"
+    },
+    {
+      "rank": 31,
+      "slug": "ant-design",
+      "name": "Ant Design",
+      "package": "antd",
+      "category": "ui-components",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/antd"
+    },
+    {
+      "rank": 32,
+      "slug": "radix-ui",
+      "name": "Radix UI",
+      "package": "radix-ui",
+      "category": "ui-components",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/radix-ui"
+    },
+    {
+      "rank": 33,
+      "slug": "motion",
+      "name": "Motion",
+      "package": "motion",
+      "category": "animation-interactions",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/motion"
+    },
+    {
+      "rank": 34,
+      "slug": "recharts",
+      "name": "Recharts",
+      "package": "recharts",
+      "category": "charts-visualization-3d",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/recharts"
+    },
+    {
+      "rank": 35,
+      "slug": "lodash-es",
+      "name": "Lodash ES",
+      "package": "lodash-es",
+      "category": "utilities",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/lodash-es"
+    },
+    {
+      "rank": 36,
+      "slug": "hook-form-resolvers",
+      "name": "Hook Form Resolvers",
+      "package": "@hookform/resolvers",
+      "category": "forms-validation",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/@hookform/resolvers"
+    },
+    {
+      "rank": 37,
+      "slug": "socket-io-client",
+      "name": "Socket.IO Client",
+      "package": "socket.io-client",
+      "category": "data-fetching-apis",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/socket.io-client"
+    },
+    {
+      "rank": 38,
+      "slug": "react-i18next",
+      "name": "react-i18next",
+      "package": "react-i18next",
+      "category": "utilities",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/react-i18next"
+    },
+    {
+      "rank": 39,
+      "slug": "sentry-for-react",
+      "name": "Sentry for React",
+      "package": "@sentry/react",
+      "category": "testing-monitoring",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/@sentry/react"
+    },
+    {
+      "rank": 40,
+      "slug": "sass",
+      "name": "Sass",
+      "package": "sass",
+      "category": "styling-design-systems",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/sass"
+    },
+    {
+      "rank": 41,
+      "slug": "tanstack-virtual",
+      "name": "TanStack Virtual",
+      "package": "@tanstack/react-virtual",
+      "category": "routing-tables-performance",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/@tanstack/react-virtual"
+    },
+    {
+      "rank": 42,
+      "slug": "ag-grid-react",
+      "name": "AG Grid React",
+      "package": "ag-grid-react",
+      "category": "routing-tables-performance",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/ag-grid-react"
+    },
+    {
+      "rank": 43,
+      "slug": "d3",
+      "name": "D3",
+      "package": "d3",
+      "category": "charts-visualization-3d",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/d3"
+    },
+    {
+      "rank": 44,
+      "slug": "react-select",
+      "name": "React Select",
+      "package": "react-select",
+      "category": "forms-validation",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/react-select"
+    },
+    {
+      "rank": 45,
+      "slug": "mantine",
+      "name": "Mantine",
+      "package": "@mantine/core",
+      "category": "ui-components",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/@mantine/core"
+    },
+    {
+      "rank": 46,
+      "slug": "tailwind-merge",
+      "name": "Tailwind Merge",
+      "package": "tailwind-merge",
+      "category": "styling-design-systems",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/tailwind-merge"
+    },
+    {
+      "rank": 47,
+      "slug": "class-variance-authority",
+      "name": "Class Variance Authority",
+      "package": "class-variance-authority",
+      "category": "styling-design-systems",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/class-variance-authority"
+    },
+    {
+      "rank": 48,
+      "slug": "redux-persist",
+      "name": "Redux Persist",
+      "package": "redux-persist",
+      "category": "state-management",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/redux-persist"
+    },
+    {
+      "rank": 49,
+      "slug": "jotai",
+      "name": "Jotai",
+      "package": "jotai",
+      "category": "state-management",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/jotai"
+    },
+    {
+      "rank": 50,
+      "slug": "day-js",
+      "name": "Day.js",
+      "package": "dayjs",
+      "category": "utilities",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/dayjs"
+    },
+    {
+      "rank": 51,
+      "slug": "lucide-react",
+      "name": "Lucide React",
+      "package": "lucide-react",
+      "category": "utilities",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/lucide-react"
+    },
+    {
+      "rank": 52,
+      "slug": "chakra-ui",
+      "name": "Chakra UI",
+      "package": "@chakra-ui/react",
+      "category": "ui-components",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/@chakra-ui/react"
+    },
+    {
+      "rank": 53,
+      "slug": "next-js-bundle-analyzer",
+      "name": "Next.js Bundle Analyzer",
+      "package": "@next/bundle-analyzer",
+      "category": "testing-monitoring",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/@next/bundle-analyzer"
+    },
+    {
+      "rank": 54,
+      "slug": "emotion",
+      "name": "Emotion",
+      "package": "@emotion/react",
+      "category": "styling-design-systems",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/@emotion/react"
+    },
+    {
+      "rank": 55,
+      "slug": "gsap",
+      "name": "GSAP",
+      "package": "gsap",
+      "category": "animation-interactions",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/gsap"
+    },
+    {
+      "rank": 56,
+      "slug": "dnd-kit",
+      "name": "dnd kit",
+      "package": "@dnd-kit/core",
+      "category": "animation-interactions",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/@dnd-kit/core"
+    },
+    {
+      "rank": 57,
+      "slug": "three-js",
+      "name": "Three.js",
+      "package": "three",
+      "category": "charts-visualization-3d",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/three"
+    },
+    {
+      "rank": 58,
+      "slug": "react-three-fiber",
+      "name": "React Three Fiber",
+      "package": "@react-three/fiber",
+      "category": "charts-visualization-3d",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/@react-three/fiber"
+    },
+    {
+      "rank": 59,
+      "slug": "tanstack-router",
+      "name": "TanStack Router",
+      "package": "@tanstack/react-router",
+      "category": "routing-tables-performance",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/@tanstack/react-router"
+    },
+    {
+      "rank": 60,
+      "slug": "react-intersection-observer",
+      "name": "React Intersection Observer",
+      "package": "react-intersection-observer",
+      "category": "routing-tables-performance",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/react-intersection-observer"
+    },
+    {
+      "rank": 61,
+      "slug": "graphql-request",
+      "name": "GraphQL Request",
+      "package": "graphql-request",
+      "category": "data-fetching-apis",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/graphql-request"
+    },
+    {
+      "rank": 62,
+      "slug": "trpc-react-query",
+      "name": "tRPC React Query",
+      "package": "@trpc/react-query",
+      "category": "data-fetching-apis",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/@trpc/react-query"
+    },
+    {
+      "rank": 63,
+      "slug": "headless-ui",
+      "name": "Headless UI",
+      "package": "@headlessui/react",
+      "category": "ui-components",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/@headlessui/react"
+    },
+    {
+      "rank": 64,
+      "slug": "react-aria-components",
+      "name": "React Aria Components",
+      "package": "react-aria-components",
+      "category": "ui-components",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/react-aria-components"
+    },
+    {
+      "rank": 65,
+      "slug": "classnames",
+      "name": "classnames",
+      "package": "classnames",
+      "category": "styling-design-systems",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/classnames"
+    },
+    {
+      "rank": 66,
+      "slug": "react-daypicker",
+      "name": "React DayPicker",
+      "package": "react-day-picker",
+      "category": "forms-validation",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/react-day-picker"
+    },
+    {
+      "rank": 67,
+      "slug": "react-datepicker",
+      "name": "React DatePicker",
+      "package": "react-datepicker",
+      "category": "forms-validation",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/react-datepicker"
+    },
+    {
+      "rank": 68,
+      "slug": "mobx",
+      "name": "MobX",
+      "package": "mobx",
+      "category": "state-management",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/mobx"
+    },
+    {
+      "rank": 69,
+      "slug": "xstate",
+      "name": "XState",
+      "package": "xstate",
+      "category": "state-management",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/xstate"
+    },
+    {
+      "rank": 70,
+      "slug": "react-chart-js-2",
+      "name": "React Chart.js 2",
+      "package": "react-chartjs-2",
+      "category": "charts-visualization-3d",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/react-chartjs-2"
+    },
+    {
+      "rank": 71,
+      "slug": "react-flow",
+      "name": "React Flow",
+      "package": "@xyflow/react",
+      "category": "charts-visualization-3d",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/@xyflow/react"
+    },
+    {
+      "rank": 72,
+      "slug": "react-virtuoso",
+      "name": "React Virtuoso",
+      "package": "react-virtuoso",
+      "category": "routing-tables-performance",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/react-virtuoso"
+    },
+    {
+      "rank": 73,
+      "slug": "react-icons",
+      "name": "React Icons",
+      "package": "react-icons",
+      "category": "utilities",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/react-icons"
+    },
+    {
+      "rank": 74,
+      "slug": "react-dropzone",
+      "name": "React Dropzone",
+      "package": "react-dropzone",
+      "category": "utilities",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/react-dropzone"
+    },
+    {
+      "rank": 75,
+      "slug": "react-markdown",
+      "name": "React Markdown",
+      "package": "react-markdown",
+      "category": "utilities",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/react-markdown"
+    },
+    {
+      "rank": 76,
+      "slug": "sonner",
+      "name": "Sonner",
+      "package": "sonner",
+      "category": "utilities",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/sonner"
+    },
+    {
+      "rank": 77,
+      "slug": "react-hot-toast",
+      "name": "React Hot Toast",
+      "package": "react-hot-toast",
+      "category": "utilities",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/react-hot-toast"
+    },
+    {
+      "rank": 78,
+      "slug": "react-dnd",
+      "name": "React DnD",
+      "package": "react-dnd",
+      "category": "animation-interactions",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/react-dnd"
+    },
+    {
+      "rank": 79,
+      "slug": "react-spring",
+      "name": "React Spring",
+      "package": "@react-spring/web",
+      "category": "animation-interactions",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/@react-spring/web"
+    },
+    {
+      "rank": 80,
+      "slug": "embla-carousel",
+      "name": "Embla Carousel",
+      "package": "embla-carousel-react",
+      "category": "animation-interactions",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/embla-carousel-react"
+    },
+    {
+      "rank": 81,
+      "slug": "lottie-react",
+      "name": "Lottie React",
+      "package": "lottie-react",
+      "category": "animation-interactions",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/lottie-react"
+    },
+    {
+      "rank": 82,
+      "slug": "react-bootstrap",
+      "name": "React Bootstrap",
+      "package": "react-bootstrap",
+      "category": "ui-components",
+      "tier": 2,
+      "npm": "https://www.npmjs.com/package/react-bootstrap"
+    },
+    {
+      "rank": 83,
+      "slug": "primereact",
+      "name": "PrimeReact",
+      "package": "primereact",
+      "category": "ui-components",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/primereact"
+    },
+    {
+      "rank": 84,
+      "slug": "heroui",
+      "name": "HeroUI",
+      "package": "@heroui/react",
+      "category": "ui-components",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/@heroui/react"
+    },
+    {
+      "rank": 85,
+      "slug": "ky",
+      "name": "Ky",
+      "package": "ky",
+      "category": "data-fetching-apis",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/ky"
+    },
+    {
+      "rank": 86,
+      "slug": "urql",
+      "name": "urql",
+      "package": "urql",
+      "category": "data-fetching-apis",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/urql"
+    },
+    {
+      "rank": 87,
+      "slug": "react-use-websocket",
+      "name": "React Use WebSocket",
+      "package": "react-use-websocket",
+      "category": "data-fetching-apis",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/react-use-websocket"
+    },
+    {
+      "rank": 88,
+      "slug": "valtio",
+      "name": "Valtio",
+      "package": "valtio",
+      "category": "state-management",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/valtio"
+    },
+    {
+      "rank": 89,
+      "slug": "legend-state",
+      "name": "Legend-State",
+      "package": "@legendapp/state",
+      "category": "state-management",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/@legendapp/state"
+    },
+    {
+      "rank": 90,
+      "slug": "vanilla-extract",
+      "name": "vanilla-extract",
+      "package": "@vanilla-extract/css",
+      "category": "styling-design-systems",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/@vanilla-extract/css"
+    },
+    {
+      "rank": 91,
+      "slug": "tailwind-variants",
+      "name": "Tailwind Variants",
+      "package": "tailwind-variants",
+      "category": "styling-design-systems",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/tailwind-variants"
+    },
+    {
+      "rank": 92,
+      "slug": "tanstack-form",
+      "name": "TanStack Form",
+      "package": "@tanstack/react-form",
+      "category": "forms-validation",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/@tanstack/react-form"
+    },
+    {
+      "rank": 93,
+      "slug": "react-number-format",
+      "name": "React Number Format",
+      "package": "react-number-format",
+      "category": "forms-validation",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/react-number-format"
+    },
+    {
+      "rank": 94,
+      "slug": "react-transition-group",
+      "name": "React Transition Group",
+      "package": "react-transition-group",
+      "category": "animation-interactions",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/react-transition-group"
+    },
+    {
+      "rank": 95,
+      "slug": "use-gesture",
+      "name": "Use Gesture",
+      "package": "@use-gesture/react",
+      "category": "animation-interactions",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/@use-gesture/react"
+    },
+    {
+      "rank": 96,
+      "slug": "lenis",
+      "name": "Lenis",
+      "package": "lenis",
+      "category": "animation-interactions",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/lenis"
+    },
+    {
+      "rank": 97,
+      "slug": "drei",
+      "name": "Drei",
+      "package": "@react-three/drei",
+      "category": "charts-visualization-3d",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/@react-three/drei"
+    },
+    {
+      "rank": 98,
+      "slug": "echarts-for-react",
+      "name": "ECharts for React",
+      "package": "echarts-for-react",
+      "category": "charts-visualization-3d",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/echarts-for-react"
+    },
+    {
+      "rank": 99,
+      "slug": "visx",
+      "name": "visx",
+      "package": "@visx/visx",
+      "category": "charts-visualization-3d",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/@visx/visx"
+    },
+    {
+      "rank": 100,
+      "slug": "nivo",
+      "name": "Nivo",
+      "package": "@nivo/core",
+      "category": "charts-visualization-3d",
+      "tier": 3,
+      "npm": "https://www.npmjs.com/package/@nivo/core"
+    }
+  ]
+}

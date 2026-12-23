@@ -1,0 +1,873 @@
+{
+  "react-router-dom": {
+    "url": "https://reactrouter.com/",
+    "version": "7.18.8",
+    "peers": {
+      "react": ">=18",
+      "react-dom": ">=18"
+    },
+    "description": "Declarative routing for React web applications"
+  },
+  "next-js": {
+    "url": "https://nextjs.org/docs",
+    "version": "16.5.3",
+    "peers": {
+      "sass": "^1.3.0",
+      "react": "^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0",
+      "react-dom": "^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0",
+      "@playwright/test": "^1.51.1",
+      "@opentelemetry/api": "^1.1.0",
+      "babel-plugin-react-compiler": "*"
+    },
+    "description": "The React Framework"
+  },
+  "tanstack-query": {
+    "url": "https://tanstack.com/query/latest/docs/framework/react/overview",
+    "version": "5.108.9",
+    "peers": {
+      "react": "^18 || ^19",
+      "@types/react": "^18 || ^19"
+    },
+    "description": "Hooks for managing, caching and syncing asynchronous and remote data in React"
+  },
+  "axios": {
+    "url": "https://axios-http.com",
+    "version": "1.23.0",
+    "description": "Promise based HTTP client for the browser and node.js"
+  },
+  "react-hook-form": {
+    "url": "https://react-hook-form.com",
+    "version": "7.94.0",
+    "peers": {
+      "react": "^16.8.0 || ^17 || ^18 || ^19",
+      "@types/react": "*"
+    },
+    "description": "Performant, flexible and extensible forms library for React Hooks"
+  },
+  "redux-toolkit": {
+    "url": "https://redux-toolkit.js.org",
+    "version": "2.17.0",
+    "peers": {
+      "react": "^16.9.0 || ^17.0.0 || ^18 || ^19",
+      "react-redux": "^7.2.1 || ^8.1.3 || ^9.0.0",
+      "@types/react": "*"
+    },
+    "description": "The official, opinionated, batteries-included toolset for efficient Redux development"
+  },
+  "react-testing-library": {
+    "url": "https://testing-library.com/docs/react-testing-library/intro/",
+    "version": "16.3.3",
+    "peers": {
+      "react": "^18.0.0 || ^19.0.0",
+      "react-dom": "^18.0.0 || ^19.0.0",
+      "@types/react": "^18.0.0 || ^19.0.0",
+      "@types/react-dom": "^18.0.0 || ^19.0.0",
+      "@testing-library/dom": "^10.0.0"
+    },
+    "description": "Simple and complete React DOM testing utilities that encourage good testing practices."
+  },
+  "tailwind-css": {
+    "url": "https://tailwindcss.com",
+    "version": "4.3.5",
+    "description": "A utility-first CSS framework for rapidly building custom user interfaces."
+  },
+  "react-redux": {
+    "url": "https://react-redux.js.org/",
+    "version": "9.3.2",
+    "peers": {
+      "react": "^18.0 || ^19",
+      "redux": "^5.0.0",
+      "@types/react": "^18.2.25 || ^19"
+    },
+    "description": "Official React bindings for Redux"
+  },
+  "vitest": {
+    "url": "https://vitest.dev",
+    "version": "5.1.2",
+    "peers": {
+      "vite": "^6.4.0 || ^7.0.0 || ^8.0.0",
+      "jsdom": "*",
+      "happy-dom": "*",
+      "@vitest/ui": "5.1.2",
+      "@types/node": "^22.0.0 || >=24.0.0",
+      "@edge-runtime/vm": "*",
+      "@opentelemetry/api": "^1.9.0",
+      "@vitest/coverage-v8": "5.1.2",
+      "@vitest/browser-preview": "5.1.2",
+      "@vitest/coverage-istanbul": "5.1.2",
+      "@vitest/browser-playwright": "5.1.2",
+      "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0"
+    },
+    "description": "Next generation testing framework powered by Vite"
+  },
+  "jest": {
+    "url": "https://jestjs.io/",
+    "version": "30.5.2",
+    "peers": {
+      "node-notifier": "^8.0.1 || ^9.0.0 || ^10.0.0"
+    },
+    "description": "Delightful JavaScript Testing."
+  },
+  "zod": {
+    "url": "https://zod.dev",
+    "version": "4.6.7",
+    "description": "TypeScript-first schema declaration and validation library with static type inference"
+  },
+  "zustand": {
+    "url": "https://github.com/pmndrs/zustand",
+    "version": "5.1.1",
+    "peers": {
+      "immer": ">=9.0.6",
+      "react": ">=18.0.0",
+      "@types/react": ">=18.0.0",
+      "use-sync-external-store": ">=1.2.0"
+    },
+    "description": "🐻 Bear necessities for state management in React"
+  },
+  "material-ui": {
+    "url": "https://mui.com/material-ui/",
+    "version": "9.6.0",
+    "peers": {
+      "react": "^17.0.0 || ^18.0.0 || ^19.0.0",
+      "react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0",
+      "@types/react": "^17.0.0 || ^18.0.0 || ^19.0.0",
+      "@emotion/react": "^11.5.0",
+      "@emotion/styled": "^11.3.0",
+      "@mui/material-pigment-css": "^9.6.0"
+    },
+    "description": "Material UI is an open-source React component library that implements Google's Material Design. It's comprehensive and can be used in production out of the box."
+  },
+  "playwright": {
+    "url": "https://playwright.dev",
+    "version": "1.66.1",
+    "description": "A high-level API to automate web browsers"
+  },
+  "apollo-client": {
+    "url": "https://www.apollographql.com/docs/react/",
+    "version": "4.3.12",
+    "peers": {
+      "rxjs": "^7.3.0",
+      "react": "^17.0.0 || ^18.0.0 || >=19.0.0-rc",
+      "graphql": "^16.0.0 || ^17.0.0",
+      "react-dom": "^17.0.0 || ^18.0.0 || >=19.0.0-rc",
+      "graphql-ws": "^5.5.5 || ^6.0.3",
+      "subscriptions-transport-ws": "^0.9.0 || ^0.11.0"
+    },
+    "description": "A fully-featured caching GraphQL client."
+  },
+  "tanstack-table": {
+    "url": "https://tanstack.com/table",
+    "version": "9.3.7",
+    "peers": {
+      "react": ">=18"
+    },
+    "description": "Headless UI for building powerful tables & datagrids for React."
+  },
+  "react-error-boundary": {
+    "url": "https://react-error-boundary-lib.vercel.app/",
+    "version": "6.1.7",
+    "peers": {
+      "react": "^18.0.0 || ^19.0.0",
+      "@types/react": "^18.0.0 || ^19.0.0"
+    },
+    "description": "Simple reusable React error boundary component"
+  },
+  "swr": {
+    "url": "https://swr.vercel.app",
+    "version": "2.5.1",
+    "peers": {
+      "react": "^16.11.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+    },
+    "description": "React Hooks library for remote data fetching"
+  },
+  "testing-library-user-event": {
+    "url": "https://testing-library.com/docs/user-event/intro/",
+    "version": "14.6.15",
+    "peers": {
+      "@testing-library/dom": ">=7.21.4"
+    },
+    "description": "Fire events the same way the user does"
+  },
+  "clsx": {
+    "url": "https://github.com/lukeed/clsx#readme",
+    "version": "2.1.1",
+    "description": "A tiny (239B) utility for constructing className strings conditionally."
+  },
+  "styled-components": {
+    "url": "https://styled-components.com",
+    "version": "6.7.0",
+    "peers": {
+      "react": ">= 16.8.0",
+      "react-dom": ">= 16.8.0",
+      "react-native": ">= 0.68.0",
+      "css-to-react-native": ">= 3.2.0"
+    },
+    "description": "Fast, expressive styling for React."
+  },
+  "yup": {
+    "url": "https://github.com/jquense/yup",
+    "version": "1.7.1",
+    "description": "Dead simple Object schema validation"
+  },
+  "formik": {
+    "url": "https://formik.org",
+    "version": "2.4.9",
+    "peers": {
+      "react": ">=16.8.0"
+    },
+    "description": "Build forms in React, without the tears"
+  },
+  "immer": {
+    "url": "https://github.com/immerjs/immer#readme",
+    "version": "11.2.26",
+    "description": "Create your next immutable state by mutating the current one"
+  },
+  "react-window": {
+    "url": "https://react-window.vercel.app/",
+    "version": "2.5.7",
+    "peers": {
+      "react": "^18.0.0 || ^19.0.0",
+      "react-dom": "^18.0.0 || ^19.0.0",
+      "@types/react": "^18.2.6 || ^19.0.0"
+    },
+    "description": "<img src=\"https://react-window.vercel.app/og.png\" alt=\"react-window logo\" width=\"400\" height=\"210\" />"
+  },
+  "mock-service-worker": {
+    "url": "https://mswjs.io",
+    "version": "3.0.13",
+    "peers": {
+      "vite": ">=6",
+      "graphql": ">=16",
+      "typescript": ">=5.9.x"
+    },
+    "description": "The industry standard for API mocking in JavaScript."
+  },
+  "cypress": {
+    "url": "https://cypress.io",
+    "version": "16.7.0",
+    "description": "Cypress is a next generation front end testing tool built for the modern web"
+  },
+  "ant-design": {
+    "url": "https://ant.design",
+    "version": "6.7.4",
+    "peers": {
+      "react": ">=18.0.0",
+      "react-dom": ">=18.0.0"
+    },
+    "description": "An enterprise-class UI design language and React components implementation"
+  },
+  "date-fns": {
+    "url": "https://date-fns.org/docs/Getting-Started",
+    "version": "4.4.0",
+    "description": "Modern JavaScript date utility library"
+  },
+  "radix-ui": {
+    "url": "https://www.radix-ui.com/primitives/docs/overview/introduction",
+    "version": "1.9.1",
+    "peers": {
+      "react": "^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc",
+      "react-dom": "^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc",
+      "@types/react": "*",
+      "@types/react-dom": "*"
+    }
+  },
+  "motion": {
+    "url": "https://motion.dev/docs/react",
+    "version": "15.0.3",
+    "peers": {
+      "react": "^18.0.0 || ^19.0.0",
+      "remix": "^3.1.0",
+      "react-dom": "^18.0.0 || ^19.0.0"
+    },
+    "description": "An animation library for JavaScript and React."
+  },
+  "lodash-es": {
+    "url": "https://lodash.com/docs/",
+    "version": "4.18.1",
+    "description": "Lodash exported as ES modules."
+  },
+  "recharts": {
+    "url": "https://github.com/recharts/recharts",
+    "version": "3.11.3",
+    "peers": {
+      "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+      "react-is": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+      "react-dom": "^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+      "@types/react": "*"
+    },
+    "description": "React charts"
+  },
+  "socket-io-client": {
+    "url": "https://socket.io/docs/v4/client-api/",
+    "version": "4.8.4",
+    "description": "Realtime application framework client"
+  },
+  "hook-form-resolvers": {
+    "url": "https://github.com/react-hook-form/resolvers",
+    "version": "7.0.26",
+    "peers": {
+      "ajv": "^8.12.0",
+      "joi": "^17.0.0 || ^18.0.0",
+      "yup": "^1.0.0",
+      "zod": "^3.25.0 || ^4.0.0",
+      "vest": ">=6.0.0",
+      "fp-ts": "^2.7.0",
+      "io-ts": "^2.0.0",
+      "effect": "^4.0.0",
+      "arktype": "^2.0.0 || ^3.0.0",
+      "typebox": "^1.0.0",
+      "valibot": ">=0.31.0 || ^1.0.0-beta.4 || ^1.0.0-rc",
+      "typanion": "^3.3.2",
+      "ajv-errors": "^3.0.0",
+      "ajv-formats": "^2.1.1 || ^3.0.0",
+      "superstruct": ">=0.12.0",
+      "@vinejs/vine": "^2.0.0 || ^3.0.0 || ^4.0.0",
+      "ata-validator": "^1.23.0",
+      "computed-types": "^1.0.0",
+      "nope-validator": ">=0.12.0",
+      "class-validator": ">=0.12.0",
+      "react-hook-form": "^7.55.0",
+      "class-transformer": ">=0.4.0",
+      "fluentvalidation-ts": "^3.0.0 || ^4.0.0 || ^5.0.0",
+      "@standard-schema/spec": "^1.0.0"
+    },
+    "description": "React Hook Form validation resolvers: Yup, Joi, Superstruct, Zod, Vest, Class Validator, io-ts, Nope, computed-types, TypeBox, arktype, Typanion, Effect-TS and VineJS"
+  },
+  "react-i18next": {
+    "url": "https://react.i18next.com/",
+    "version": "18.0.4",
+    "peers": {
+      "react": ">= 18.0.0",
+      "i18next": ">= 27.0.1",
+      "typescript": "^5 || ^6 || ^7",
+      "@types/react": "*"
+    },
+    "description": "react-i18next connects i18next to React: useTranslation and Trans in your components, the same translation files and t() as everywhere else."
+  },
+  "sentry-for-react": {
+    "url": "https://docs.sentry.io/platforms/javascript/guides/react/",
+    "version": "11.29.0",
+    "peers": {
+      "react": "17.x || 18.x || 19.x",
+      "react-router": "6.x || 7.x || 8.x"
+    },
+    "description": "Official Sentry SDK for React.js"
+  },
+  "sass": {
+    "url": "https://sass-lang.com/documentation/",
+    "version": "2.3.0",
+    "description": "A pure JavaScript implementation of Sass."
+  },
+  "storybook": {
+    "url": "https://storybook.js.org",
+    "version": "11.1.0",
+    "peers": {
+      "prettier": "^2 || ^3",
+      "@types/react": "^18.0.0 || ^19.0.0"
+    },
+    "description": "Storybook: Develop, document, and test UI components in isolation"
+  },
+  "d3": {
+    "url": "https://d3js.org",
+    "version": "7.9.2",
+    "description": "Data-Driven Documents"
+  },
+  "react-select": {
+    "url": "https://react-select.com/home",
+    "version": "5.10.2",
+    "peers": {
+      "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+      "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+    },
+    "description": "A Select control built with and for ReactJS"
+  },
+  "ag-grid-react": {
+    "url": "https://www.ag-grid.com/react-grid/",
+    "version": "37.0.0",
+    "peers": {
+      "react": "^17.0.0 || ^18.0.0 || ^19.0.0",
+      "react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0"
+    },
+    "description": "AG Grid React Component"
+  },
+  "tanstack-virtual": {
+    "url": "https://tanstack.com/virtual",
+    "version": "3.15.4",
+    "peers": {
+      "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+      "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+    },
+    "description": "Headless UI for virtualizing scrollable elements in React"
+  },
+  "class-variance-authority": {
+    "url": "https://github.com/joe-bell/cva#readme",
+    "version": "0.7.1",
+    "description": "Class Variance Authority 🧬"
+  },
+  "mantine": {
+    "url": "https://mantine.dev/",
+    "version": "9.9.1",
+    "peers": {
+      "react": "^19.2.0",
+      "react-dom": "^19.2.0",
+      "@mantine/hooks": "9.9.1"
+    },
+    "description": "React components library focused on usability, accessibility and developer experience"
+  },
+  "redux-persist": {
+    "url": "https://github.com/rt2zz/redux-persist#readme",
+    "version": "6.0.0",
+    "peers": {
+      "redux": ">4.0.0"
+    },
+    "description": "persist and rehydrate redux stores"
+  },
+  "jotai": {
+    "url": "https://github.com/pmndrs/jotai",
+    "version": "3.1.1",
+    "peers": {
+      "react": ">=18.0.0",
+      "@types/react": ">=18.0.0"
+    },
+    "description": "👻 Primitive and flexible state management for React"
+  },
+  "day-js": {
+    "url": "https://day.js.org",
+    "version": "1.11.23",
+    "description": "2KB immutable date time library alternative to Moment.js with the same modern API "
+  },
+  "gsap": {
+    "url": "https://gsap.com",
+    "version": "3.15.1",
+    "description": "GSAP is a framework-agnostic JavaScript animation library that turns developers into animation superheroes. Build high-performance animations that work in **every** major browser. Animate CSS, SVG, canvas, React, Vue, WebGL, colors, strings, motion paths,"
+  },
+  "tailwind-merge": {
+    "url": "https://github.com/dcastil/tailwind-merge",
+    "version": "3.7.3",
+    "description": "Merge Tailwind CSS classes without style conflicts"
+  },
+  "three-js": {
+    "url": "https://threejs.org/",
+    "version": "0.188.0",
+    "description": "JavaScript 3D library"
+  },
+  "chakra-ui": {
+    "url": "https://chakra-ui.com/",
+    "version": "3.38.0",
+    "peers": {
+      "react": ">=18",
+      "react-dom": ">=18",
+      "@emotion/react": ">=11"
+    },
+    "description": "Responsive and accessible React UI components built with React and Emotion"
+  },
+  "emotion": {
+    "url": "https://emotion.sh/docs/introduction",
+    "version": "11.14.0",
+    "peers": {
+      "react": ">=16.8.0"
+    },
+    "description": "> Simple styling in React."
+  },
+  "next-js-bundle-analyzer": {
+    "url": "https://nextjs.org/docs/app/guides/package-bundling",
+    "version": "16.5.3"
+  },
+  "dnd-kit": {
+    "url": "https://github.com/clauderic/dnd-kit#readme",
+    "version": "6.3.1",
+    "peers": {
+      "react": ">=16.8.0",
+      "react-dom": ">=16.8.0"
+    },
+    "description": "dnd kit – a lightweight React library for building performant and accessible drag and drop experiences"
+  },
+  "lucide-react": {
+    "url": "https://lucide.dev",
+    "version": "1.96.0",
+    "peers": {
+      "react": "^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+      "@types/react": "*"
+    },
+    "description": "A Lucide icon library package for React applications."
+  },
+  "react-three-fiber": {
+    "url": "https://r3f.docs.pmnd.rs/",
+    "version": "9.8.2",
+    "peers": {
+      "expo": ">=43.0",
+      "react": ">=19 <19.4",
+      "three": ">=0.156",
+      "expo-gl": ">=11.0",
+      "react-dom": ">=19 <19.4",
+      "expo-asset": ">=8.4",
+      "react-native": ">=0.78",
+      "expo-file-system": ">=11.0"
+    },
+    "description": "A React renderer for Threejs"
+  },
+  "tanstack-router": {
+    "url": "https://tanstack.com/router",
+    "version": "1.171.0",
+    "peers": {
+      "react": ">=18.0.0 || >=19.0.0",
+      "react-dom": ">=18.0.0 || >=19.0.0"
+    },
+    "description": "Modern and scalable routing for React applications"
+  },
+  "react-intersection-observer": {
+    "url": "https://github.com/thebuilder/react-intersection-observer#readme",
+    "version": "11.0.1",
+    "peers": {
+      "react": "^17.0.0 || ^18.0.0 || ^19.0.0",
+      "react-dom": "^17.0.0 || ^18.0.0 || ^19.0.0"
+    },
+    "description": "Monitor if a component is inside the viewport, using IntersectionObserver API"
+  },
+  "graphql-request": {
+    "url": "https://github.com/graffle-js/graffle/tree/graphql-request",
+    "version": "7.4.0",
+    "peers": {
+      "graphql": "14 - 16"
+    },
+    "description": "Minimal GraphQL client supporting Node and browsers for scripts or simple apps."
+  },
+  "headless-ui": {
+    "url": "https://github.com/tailwindlabs/headlessui#readme",
+    "version": "2.2.10",
+    "peers": {
+      "react": "^18 || ^19 || ^19.0.0-rc",
+      "react-dom": "^18 || ^19 || ^19.0.0-rc"
+    },
+    "description": "A set of completely unstyled, fully accessible UI components for React, designed to integrate beautifully with Tailwind CSS."
+  },
+  "trpc-react-query": {
+    "url": "https://trpc.io",
+    "version": "11.37.2",
+    "peers": {
+      "react": ">=18.2.0",
+      "typescript": ">=5.7.2",
+      "@trpc/client": "11.37.2",
+      "@trpc/server": "11.37.2",
+      "@tanstack/react-query": "^5.80.3"
+    },
+    "description": "The tRPC React library"
+  },
+  "react-aria-components": {
+    "url": "https://react-spectrum.adobe.com/react-aria/",
+    "version": "1.23.0",
+    "peers": {
+      "react": "^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1",
+      "react-dom": "^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1",
+      "@types/react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+    },
+    "description": "A library of styleable components built using React Aria"
+  },
+  "classnames": {
+    "url": "https://github.com/JedWatson/classnames#readme",
+    "version": "2.5.1",
+    "description": "A simple utility for conditionally joining classNames together"
+  },
+  "react-daypicker": {
+    "url": "https://daypicker.dev",
+    "version": "10.0.3",
+    "peers": {
+      "react": ">=16.8.0",
+      "@types/react": ">=16.8.0"
+    },
+    "description": "Customizable Date Picker for React"
+  },
+  "react-datepicker": {
+    "url": "https://github.com/Hacker0x01/react-datepicker",
+    "version": "9.1.0",
+    "peers": {
+      "react": "^16.9.0 || ^17 || ^18 || ^19 || ^19.0.0-rc",
+      "react-dom": "^16.9.0 || ^17 || ^18 || ^19 || ^19.0.0-rc",
+      "date-fns-tz": "^3.0.0"
+    },
+    "description": "A simple and reusable datepicker component for React"
+  },
+  "mobx": {
+    "url": "https://mobx.js.org/",
+    "version": "7.1.8",
+    "description": "Simple, scalable state management."
+  },
+  "xstate": {
+    "url": "https://stately.ai/docs/",
+    "version": "5.33.5",
+    "description": "Finite State Machines and Statecharts for the Modern Web."
+  },
+  "react-chart-js-2": {
+    "url": "https://react-chartjs-2.js.org",
+    "version": "6.0.2",
+    "peers": {
+      "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+      "chart.js": "^4.1.1"
+    },
+    "description": "React components for Chart.js, the most popular charting library."
+  },
+  "react-flow": {
+    "url": "https://reactflow.dev",
+    "version": "13.1.0",
+    "peers": {
+      "react": ">=18",
+      "react-dom": ">=18",
+      "@types/react": ">=18",
+      "@types/react-dom": ">=18"
+    },
+    "description": "React Flow - A highly customizable React library for building node-based editors and interactive flow charts."
+  },
+  "react-virtuoso": {
+    "url": "https://virtuoso.dev/",
+    "version": "4.18.27",
+    "peers": {
+      "react": ">=16 || >=17 || >= 18 || >= 19",
+      "react-dom": ">=16 || >=17 || >= 18 || >=19"
+    },
+    "description": "A virtual scroll React component for efficiently rendering large scrollable lists, grids, tables, and feeds"
+  },
+  "react-icons": {
+    "url": "https://github.com/react-icons/react-icons#readme",
+    "version": "5.7.0",
+    "peers": {
+      "react": "*"
+    },
+    "description": "SVG React icons of popular icon packs using ES6 imports"
+  },
+  "react-dropzone": {
+    "url": "https://github.com/react-dropzone/react-dropzone",
+    "version": "20.2.3",
+    "peers": {
+      "react": ">= 18",
+      "@types/react": "*"
+    },
+    "description": "Simple HTML5 drag-drop zone with React.js"
+  },
+  "sonner": {
+    "url": "https://sonner.emilkowal.ski/",
+    "version": "2.0.8",
+    "peers": {
+      "react": "^18.0.0 || ^19.0.0 || ^19.0.0-rc",
+      "react-dom": "^18.0.0 || ^19.0.0 || ^19.0.0-rc",
+      "@types/react": "^18.0.0 || ^19.0.0"
+    },
+    "description": "An opinionated toast component for React."
+  },
+  "react-markdown": {
+    "url": "https://github.com/remarkjs/react-markdown#readme",
+    "version": "10.1.0",
+    "peers": {
+      "react": ">=18",
+      "@types/react": ">=18"
+    },
+    "description": "React component to render markdown"
+  },
+  "react-hot-toast": {
+    "url": "https://github.com/timolins/react-hot-toast#readme",
+    "version": "2.6.1",
+    "peers": {
+      "react": ">=16",
+      "react-dom": ">=16",
+      "@types/react": "*",
+      "@types/react-dom": "*"
+    },
+    "description": "Smoking hot React Notifications. Lightweight, customizable and beautiful by default."
+  },
+  "react-dnd": {
+    "url": "https://react-dnd.github.io/react-dnd/",
+    "version": "16.0.1",
+    "peers": {
+      "react": ">= 16.14",
+      "@types/node": ">= 12",
+      "@types/react": ">= 16",
+      "@types/hoist-non-react-statics": ">= 3.3.1"
+    },
+    "description": "Drag and Drop for React"
+  },
+  "react-spring": {
+    "url": "https://github.com/pmndrs/react-spring#readme",
+    "version": "10.1.2",
+    "peers": {
+      "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+      "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+    },
+    "description": "`react-dom` support"
+  },
+  "embla-carousel": {
+    "url": "https://www.embla-carousel.com",
+    "version": "8.6.0",
+    "peers": {
+      "react": "^16.8.0 || ^17.0.1 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc"
+    },
+    "description": "A lightweight carousel library with fluid motion and great swipe precision"
+  },
+  "lottie-react": {
+    "url": "https://lottiereact.com",
+    "version": "3.1.2",
+    "peers": {
+      "react": "^18.2.0 || ^19.0.0",
+      "react-dom": "^18.2.0 || ^19.0.0"
+    },
+    "description": "Lottie animations in React: one component for the easy path, the whole engine when you need control."
+  },
+  "react-bootstrap": {
+    "url": "https://react-bootstrap.github.io/",
+    "version": "2.10.10",
+    "peers": {
+      "react": ">=16.14.0",
+      "react-dom": ">=16.14.0",
+      "@types/react": ">=16.14.8"
+    },
+    "description": "Bootstrap 5 components built with React"
+  },
+  "primereact": {
+    "url": "https://primereact.dev",
+    "version": "11.2.4",
+    "peers": {
+      "react": ">=19.0.0",
+      "react-dom": ">=19.0.0"
+    },
+    "description": "A rich set of premium UI Components for React."
+  },
+  "ky": {
+    "url": "https://github.com/sindresorhus/ky#readme",
+    "version": "2.3.0",
+    "description": "Tiny and elegant HTTP client based on the Fetch API"
+  },
+  "react-use-websocket": {
+    "url": "https://github.com/robtaussig/react-use-websocket#readme",
+    "version": "4.13.0",
+    "description": "React Hook for WebSocket communication"
+  },
+  "heroui": {
+    "url": "https://heroui.com",
+    "version": "3.2.9",
+    "peers": {
+      "react": ">=19.0.0",
+      "react-dom": ">=19.0.0",
+      "react-aria": "^3.54.0",
+      "tailwindcss": ">=4.0.0",
+      "react-aria-components": "^1.23.0",
+      "@internationalized/date": "^3.12.4"
+    },
+    "description": "🚀 Beautiful and modern React UI library built with Tailwind CSS 4.0."
+  },
+  "urql": {
+    "url": "https://urql.dev/docs/",
+    "version": "5.0.5",
+    "peers": {
+      "react": ">= 16.8.0",
+      "@urql/core": "^6.0.0"
+    },
+    "description": "A highly customizable and versatile GraphQL client for React"
+  },
+  "valtio": {
+    "url": "https://github.com/pmndrs/valtio",
+    "version": "2.3.2",
+    "peers": {
+      "react": ">=18.0.0",
+      "@types/react": ">=18.0.0"
+    },
+    "description": "🧙 Valtio makes proxy-state simple for React and Vanilla"
+  },
+  "legend-state": {
+    "url": "https://github.com/LegendApp/legend-state#readme",
+    "version": "2.1.15",
+    "peers": {
+      "react": ">=16.8.0"
+    },
+    "description": "legend-state"
+  },
+  "tailwind-variants": {
+    "url": "https://github.com/heroui-inc/tailwind-variants#readme",
+    "version": "4.1.0",
+    "description": "🦄 Tailwindcss first-class variant API"
+  },
+  "vanilla-extract": {
+    "url": "https://vanilla-extract.style/documentation/getting-started/",
+    "version": "1.21.3",
+    "description": "Zero-runtime Stylesheets-in-TypeScript"
+  },
+  "react-number-format": {
+    "url": "https://s-yadav.github.io/react-number-format/docs/intro",
+    "version": "5.4.5",
+    "peers": {
+      "react": "^0.14 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0",
+      "react-dom": "^0.14 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+    },
+    "description": "React component to format number in an input or as a text."
+  },
+  "lenis": {
+    "url": "https://github.com/darkroomengineering/lenis",
+    "version": "1.3.32",
+    "peers": {
+      "vue": ">=3.0.0",
+      "react": ">=17.0.0",
+      "@nuxt/kit": ">=3.0.0"
+    },
+    "description": "How smooth scroll should be"
+  },
+  "react-transition-group": {
+    "url": "https://github.com/reactjs/react-transition-group#readme",
+    "version": "4.4.5",
+    "peers": {
+      "react": ">=16.6.0",
+      "react-dom": ">=16.6.0"
+    },
+    "description": "A react component toolset for managing animations"
+  },
+  "use-gesture": {
+    "url": "https://use-gesture.netlify.app",
+    "version": "10.3.1",
+    "peers": {
+      "react": ">= 16.8.0"
+    },
+    "description": "React target for @use-gesture"
+  },
+  "drei": {
+    "url": "https://github.com/pmndrs/drei",
+    "version": "10.7.9",
+    "peers": {
+      "react": "^19",
+      "three": ">=0.159",
+      "react-dom": "^19",
+      "@react-three/fiber": "^9.0.0"
+    },
+    "description": "useful add-ons for react-three-fiber"
+  },
+  "visx": {
+    "url": "https://github.com/airbnb/visx#readme",
+    "version": "4.0.0",
+    "peers": {
+      "react": "^18.0.0 || ^19.0.0",
+      "react-dom": "^18.0.0 || ^19.0.0",
+      "@types/react": "^18.0.0 || ^19.0.0",
+      "@types/react-dom": "^18.0.0 || ^19.0.0"
+    },
+    "description": "One stop install for all visx packages"
+  },
+  "nivo": {
+    "url": "https://nivo.rocks/",
+    "version": "0.99.0",
+    "peers": {
+      "react": "^16.14 || ^17.0 || ^18.0 || ^19.0"
+    }
+  },
+  "echarts-for-react": {
+    "url": "https://github.com/hustcc/echarts-for-react",
+    "version": "3.1.0",
+    "peers": {
+      "react": "^15.0.0 || >=16.0.0",
+      "echarts": "^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0"
+    },
+    "description": " Apache Echarts components for React."
+  },
+  "tanstack-form": {
+    "url": "https://tanstack.com/form/latest/docs/overview",
+    "version": "1.33.6",
+    "peers": {
+      "react": "^17.0.0 || ^18.0.0 || ^19.0.0"
+    },
+    "description": "Powerful, type-safe forms for React."
+  }
+}

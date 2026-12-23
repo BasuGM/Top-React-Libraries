@@ -1,0 +1,1402 @@
+{
+  "tanstack-query": [
+    {
+      "question": "Why include the selected project ID in a query key?",
+      "answer": "The key identifies cached data. Use ['issues', projectId] so switching projects selects a separate result and returning can reuse that project's cached issues. Include filters that change the response too."
+    },
+    {
+      "question": "How do staleTime and gcTime differ in v5?",
+      "answer": "staleTime controls freshness. gcTime controls how long an unused query stays in memory. A stale query can still display cached data while a trigger such as remount starts a background refetch."
+    },
+    {
+      "question": "Two edits overlap and the first fails. Why can snapshot rollback lose data?",
+      "answer": "Restoring the entire old list can erase the later edit. Cancel conflicting reads, track each pending change, undo only the failed change and reconcile with the server after outstanding writes settle. Serializing writes per item is a simpler option."
+    }
+  ],
+  "zod": [
+    {
+      "question": "Why validate an API response when TypeScript already describes it?",
+      "answer": "Type annotations disappear at runtime. A server can return null for a required string. Parsing the response at the boundary catches the mismatch before a component calls string methods."
+    },
+    {
+      "question": "When would you use safeParse instead of parse?",
+      "answer": "Use safeParse for expected failures such as form input. Branch on success to read data or error. parse throws on invalid input, which works when a higher layer already handles validation exceptions."
+    },
+    {
+      "question": "A form sends a string and the schema transforms it to a number. Which type belongs in the submit handler?",
+      "answer": "Use z.input<typeof schema> for raw values and z.output<typeof schema> for a handler receiving parsed data. Verify that the form integration actually passes the transformed result. Reject empty strings before number conversion if blank must stay invalid."
+    }
+  ],
+  "react-three-fiber": [
+    {
+      "question": "What does a mesh element represent inside Canvas?",
+      "answer": "It describes a Three.js mesh in the scene graph. Its geometry defines the shape and its material determines the surface appearance. React reconciles that object through the Fiber renderer."
+    },
+    {
+      "question": "How do you rotate a mesh at the same speed on 60 Hz and 120 Hz displays?",
+      "answer": "Use useFrame inside Canvas and increment rotation by angular speed times delta in seconds. Mutate the mesh through a ref so each frame avoids a React state update."
+    },
+    {
+      "question": "A static product viewer keeps the GPU busy. What would you change?",
+      "answer": "Try frameloop='demand' and invalidate after imperative changes such as control updates. Request further frames while damping continues. Check idle rendering and verify that dragging and camera transitions still update smoothly."
+    }
+  ],
+  "next-js": [
+    {
+      "question": "Which parts of a Next.js page benefit from Server Components?",
+      "answer": "Keep data access on the server and ship rendered output instead of component logic."
+    },
+    {
+      "question": "When is use client necessary?",
+      "answer": "Mark an interactive entry point when it needs hooks or browser events. Keep the surrounding layout server rendered."
+    },
+    {
+      "question": "A static export needs per-user pricing. Where should it run?",
+      "answer": "Fetch prices from an authenticated service after hydration. Build output is shared and cannot hold user secrets."
+    }
+  ],
+  "redux-toolkit": [
+    {
+      "question": "What does createSlice generate from a reducer map?",
+      "answer": "Generate action creators and a reducer from named case reducers."
+    },
+    {
+      "question": "Why does draft mutation work?",
+      "answer": "Immer records changes and produces immutable updates. Mutating the same object outside the reducer bypasses this protection."
+    },
+    {
+      "question": "Old search requests overwrite newer results. How can a slice reject them?",
+      "answer": "Store the pending requestId and accept only matching fulfilled and rejected actions. Cancellation alone can race with completion."
+    }
+  ],
+  "react-router-dom": [
+    {
+      "question": "How can a dashboard preserve its shell across nested routes?",
+      "answer": "Render child matches through the parent Outlet so shared navigation stays mounted."
+    },
+    {
+      "question": "How does replace affect navigation?",
+      "answer": "It replaces the current history entry. Use it for a login redirect to avoid returning to the login screen."
+    },
+    {
+      "question": "Refreshing a deep URL on static hosting returns 404. What changes?",
+      "answer": "Configure a fallback to the app shell or use hash routing if rewrites are unavailable. Client matching starts only after HTML loads."
+    }
+  ],
+  "react-hook-form": [
+    {
+      "question": "How does register connect a native input to the form?",
+      "answer": "Connect an uncontrolled input to form state through its ref, name and event handlers."
+    },
+    {
+      "question": "When does Controller help?",
+      "answer": "Adapt controlled widgets with custom value and change props. Avoid registering the same field twice."
+    },
+    {
+      "question": "A server refresh erases dirty edits. How can new defaults be applied?",
+      "answer": "Subscribe to dirtyFields and reset with keepDirtyValues. Compare conflicting server changes before submitting."
+    }
+  ],
+  "react-testing-library": [
+    {
+      "question": "How would you locate the Save button without a CSS selector?",
+      "answer": "Locate a control by accessible semantics and name, as a button labelled Save."
+    },
+    {
+      "question": "How do findBy and queryBy differ?",
+      "answer": "findBy retries asynchronously. queryBy returns null immediately for a missing match, useful for absence assertions."
+    },
+    {
+      "question": "A loading spinner vanishes before the test observes it. How should the test change?",
+      "answer": "Control the response with a deferred promise when loading is the requirement. Otherwise await the final content directly."
+    }
+  ],
+  "axios": [
+    {
+      "question": "Where can Axios attach an access token across requests?",
+      "answer": "Apply shared request or response logic such as attaching the current access token."
+    },
+    {
+      "question": "How can a component stop a request?",
+      "answer": "Pass an AbortController signal and abort on cleanup. Handle cancellation separately from network errors."
+    },
+    {
+      "question": "Twenty calls return 401 together. How do you prevent a refresh storm?",
+      "answer": "Share one refresh promise, replay each eligible request once and exclude the refresh endpoint. Clear credentials on failure."
+    }
+  ],
+  "react-redux": [
+    {
+      "question": "How do React Redux hooks find the right store?",
+      "answer": "Make a store available through context to connected descendants."
+    },
+    {
+      "question": "Why can useSelector trigger unnecessary renders?",
+      "answer": "It compares results by reference by default. A newly allocated object fails that comparison on every dispatch."
+    },
+    {
+      "question": "A dashboard with thousands of rows rerenders on one change. What helps?",
+      "answer": "Select stable IDs in the parent and let memoized rows select individual entities. Preserve identity for unchanged records."
+    }
+  ],
+  "tailwind-css": [
+    {
+      "question": "How can Tailwind express a responsive grid directly in markup?",
+      "answer": "Compose styling in markup with small classes for spacing, layout and colour."
+    },
+    {
+      "question": "How do breakpoint prefixes work?",
+      "answer": "Unprefixed styles apply by default. A prefix such as md applies from its minimum width upward."
+    },
+    {
+      "question": "Production drops dynamically assembled colour classes. How do you fix it?",
+      "answer": "Map variants to complete literal class names in scanned files. The scanner cannot evaluate string interpolation."
+    }
+  ],
+  "jest": [
+    {
+      "question": "What does a Jest mock record about a call?",
+      "answer": "Replace a dependency with a callable that records arguments and results."
+    },
+    {
+      "question": "How do clearing and resetting mocks differ?",
+      "answer": "Clearing removes call history. Resetting also removes the implementation."
+    },
+    {
+      "question": "A retry test times out with fake timers. What should advance?",
+      "answer": "Advance timers asynchronously so promise callbacks can schedule later retries. Await the operation and restore real timers after each test."
+    }
+  ],
+  "zustand": [
+    {
+      "question": "How can a counter subscribe to just one Zustand field?",
+      "answer": "Subscribe a component to the specific state it renders."
+    },
+    {
+      "question": "Does set merge nested state?",
+      "answer": "It merges one level. Copy unchanged nested properties yourself or use an immutable update helper."
+    },
+    {
+      "question": "SSR users see another account’s cart. What boundary is missing?",
+      "answer": "Create a store per request and initialize the browser with matching data. A module singleton on the server can cross requests."
+    }
+  ],
+  "material-ui": [
+    {
+      "question": "Where should a product define its shared MUI palette?",
+      "answer": "Supply shared palette, typography and component defaults through context."
+    },
+    {
+      "question": "When should sx replace a theme override?",
+      "answer": "Use sx for local adjustments. Put repeated component defaults in the theme so variants stay consistent."
+    },
+    {
+      "question": "A dialog appears behind a custom header. How should layering be fixed?",
+      "answer": "Inspect portal placement and stacking contexts. Adjust the shared zIndex scale together rather than escalating one nested child."
+    }
+  ],
+  "vitest": [
+    {
+      "question": "How can Vitest observe calls without replacing the method?",
+      "answer": "Observe calls to an existing method while preserving its behavior until overridden."
+    },
+    {
+      "question": "Why can vi.mock reference an uninitialized variable?",
+      "answer": "Module mocks are hoisted. Create shared factory values with vi.hoisted before imports run."
+    },
+    {
+      "question": "Tests pass alone but fail together after stubbing globals. How do you isolate them?",
+      "answer": "Use vi.stubGlobal and restore with vi.unstubAllGlobals after each test. Reset separately cached module state when needed."
+    }
+  ],
+  "playwright": [
+    {
+      "question": "What lets a Playwright locator survive a DOM replacement?",
+      "answer": "Describe how to find elements again when an action runs after a rerender."
+    },
+    {
+      "question": "Why prefer web assertions to immediate reads?",
+      "answer": "They retry until the expected condition holds. A single text read can capture a loading state."
+    },
+    {
+      "question": "Parallel checkout tests corrupt one shared cart. Does a new browser context solve it?",
+      "answer": "Contexts isolate cookies and storage, but backend records remain shared. Allocate unique accounts or seed independent carts per worker."
+    }
+  ],
+  "tanstack-table": [
+    {
+      "question": "Which rendering decisions does TanStack Table leave to you?",
+      "answer": "Build row and column models while leaving markup and styling to the application."
+    },
+    {
+      "question": "How does manualPagination change the row model?",
+      "answer": "It assumes supplied data is already paginated. Provide a total count for navigation."
+    },
+    {
+      "question": "Sorting a remote table changes only the current page. How can ordering be global?",
+      "answer": "Move sorting and filtering to the server with pagination. Reset the page on changes and key requests by the full state."
+    }
+  ],
+  "apollo-client": [
+    {
+      "question": "How can Apollo share an author across multiple posts?",
+      "answer": "Store identifiable GraphQL entities once so multiple query results can reference them."
+    },
+    {
+      "question": "How does cache-and-network behave?",
+      "answer": "Return available cached results while also requesting fresh data. Subscribers can receive multiple results."
+    },
+    {
+      "question": "Two tenants share product IDs and overwrite prices. How should the cache change?",
+      "answer": "Include tenant and product identifiers in keyFields and query both. Isolate or clear caches across account transitions."
+    }
+  ],
+  "react-error-boundary": [
+    {
+      "question": "What does an error boundary render after a child throws?",
+      "answer": "Replace a failing descendant render with fallback UI."
+    },
+    {
+      "question": "Are rejected click handlers caught automatically?",
+      "answer": "No. Handle the rejection explicitly and use showBoundary to forward it when appropriate."
+    },
+    {
+      "question": "Retry immediately crashes on the same cached error. How do you recover?",
+      "answer": "Clear the failed resource during onReset and change resetKeys when navigating to another record. Avoid automatic retry loops."
+    }
+  ],
+  "testing-library-user-event": [
+    {
+      "question": "Why does user-event model more than a single change event?",
+      "answer": "Model interactions as sequences of focus, keyboard and input events."
+    },
+    {
+      "question": "Why await user.click?",
+      "answer": "The interaction may involve multiple asynchronous steps. Assert only after the interaction finishes."
+    },
+    {
+      "question": "Typing hangs under fake timers. How do you retain realistic delays?",
+      "answer": "Provide the runner’s timer advancement function to setup and await typing. Advance application debounce timers separately."
+    }
+  ],
+  "swr": [
+    {
+      "question": "How can SWR display old data while checking for changes?",
+      "answer": "Display cached data and refresh it when triggers such as focus occur."
+    },
+    {
+      "question": "How do you delay a dependent fetch?",
+      "answer": "Return a null key until the prerequisite ID exists. Include the ID once available."
+    },
+    {
+      "question": "Switching accounts briefly exposes previous profile data. How do you isolate it?",
+      "answer": "Scope cache keys to account identity, disable previous data across identities and clear sensitive entries on logout."
+    }
+  ],
+  "clsx": [
+    {
+      "question": "How would you add a class only when a button is disabled?",
+      "answer": "Join truthy strings and enabled object keys into a class string."
+    },
+    {
+      "question": "What happens to nested arrays?",
+      "answer": "They are traversed recursively and falsy values are discarded, including numeric zero."
+    },
+    {
+      "question": "A disabled button still has conflicting padding utilities. Why does argument order fail?",
+      "answer": "Joining strings does not resolve CSS precedence. Choose mutually exclusive utilities or apply a utility-aware conflict resolver."
+    }
+  ],
+  "styled-components": [
+    {
+      "question": "How does a tagged template become a styled component?",
+      "answer": "Define scoped component styles with interpolations based on props."
+    },
+    {
+      "question": "What are transient props?",
+      "answer": "Prefix styling-only props with a dollar sign to keep them off the DOM."
+    },
+    {
+      "question": "A colour picker creates thousands of generated rules. How can styles stay bounded?",
+      "answer": "Keep the rule static and update a CSS variable through inline style for continuous values. Reserve generated variants for discrete states."
+    }
+  ],
+  "yup": [
+    {
+      "question": "What is the purpose of casting in Yup?",
+      "answer": "Coerce raw values into a target shape before validation."
+    },
+    {
+      "question": "What changes in strict mode?",
+      "answer": "Validation skips coercion and transformations. A numeric string will not automatically become a number."
+    },
+    {
+      "question": "A signup form shows only one of several errors. How can you collect all failures?",
+      "answer": "Set abortEarly to false and group ValidationError.inner by field path. Preserve multiple messages per path when relevant."
+    }
+  ],
+  "formik": [
+    {
+      "question": "Which pieces of field state does Formik coordinate?",
+      "answer": "Track values, errors and touched flags together for controlled inputs."
+    },
+    {
+      "question": "When should validation messages appear?",
+      "answer": "Use touched and errors together to avoid displaying required warnings before interaction."
+    },
+    {
+      "question": "Changing the selected record silently discards edits. What should guard reinitialization?",
+      "answer": "Check dirty before switching and ask whether to discard. Reset with the accepted record as the new baseline."
+    }
+  ],
+  "immer": [
+    {
+      "question": "How does produce let callers write immutable updates?",
+      "answer": "Apply writes to a draft to derive an immutable result."
+    },
+    {
+      "question": "Why do unchanged branches retain identity?",
+      "answer": "Immer copies modified paths and structurally shares untouched branches, enabling reference comparisons."
+    },
+    {
+      "question": "A reducer throws after an arrow function pushes an item. Why?",
+      "answer": "push returns a length, so the recipe both mutates and returns a replacement. Use a block body with no return value."
+    }
+  ],
+  "react-window": [
+    {
+      "question": "Why can React Window display a very long list with few nodes?",
+      "answer": "Render visible rows plus a small buffer instead of mounting the entire list."
+    },
+    {
+      "question": "What does overscan trade off?",
+      "answer": "Extra rows reduce flashing on fast scroll but increase render and layout work."
+    },
+    {
+      "question": "Rows overlap when images finish loading. What should be measured?",
+      "answer": "Reserve image dimensions or use dynamic row heights and refresh measurements after load. Fixed sizes require predictable content."
+    }
+  ],
+  "cypress": [
+    {
+      "question": "How does Cypress handle an element that appears late?",
+      "answer": "Re-run linked queries until assertions pass or time out."
+    },
+    {
+      "question": "Why avoid chaining through a click after a rerender?",
+      "answer": "Actions run once. Query the replacement element again before making the next assertion."
+    },
+    {
+      "question": "An intercept misses a request on page load. Where should it be registered?",
+      "answer": "Register and alias the route before visiting, then wait for its response. Avoid fixed delays that mask ordering races."
+    }
+  ],
+  "mock-service-worker": [
+    {
+      "question": "Where does MSW intercept a request in the application flow?",
+      "answer": "Intercept requests at the network boundary while keeping application fetching logic intact."
+    },
+    {
+      "question": "How do browser and Node interception differ?",
+      "answer": "Browser mocking uses a service worker. Node uses low-level request interception without a browser worker."
+    },
+    {
+      "question": "An error override leaks into later tests. What cleanup is needed?",
+      "answer": "Add runtime handlers per test and resetHandlers after each test. Reset mutable fixture data independently."
+    }
+  ],
+  "storybook": [
+    {
+      "question": "What makes a Storybook story reproducible?",
+      "answer": "Capture a reproducible component state with a render configuration and args."
+    },
+    {
+      "question": "What do decorators provide?",
+      "answer": "Wrap stories with shared context such as a theme or router without changing component code."
+    },
+    {
+      "question": "A visual test flakes on timestamps and random avatars. How should fixtures change?",
+      "answer": "Inject a fixed clock and stable user data. Wait for fonts and asynchronous states before comparing screenshots."
+    }
+  ],
+  "date-fns": [
+    {
+      "question": "How can date-fns add a day without changing the original date?",
+      "answer": "Compute dates using focused functions that return new date values."
+    },
+    {
+      "question": "Why distinguish calendar days from full days?",
+      "answer": "Crossing midnight can change the calendar date after only minutes. Choose the unit that matches the business rule."
+    },
+    {
+      "question": "Adding 24 hours shifts a recurring meeting after daylight saving. How do you preserve time?",
+      "answer": "Add a calendar day in the event’s time zone and define how to handle nonexistent local times. Store the intended zone."
+    }
+  ],
+  "ant-design": [
+    {
+      "question": "How does Form.Item connect a control to the form store?",
+      "answer": "Bind a named field to the form store and attach validation rules."
+    },
+    {
+      "question": "How do you bind a Switch?",
+      "answer": "Use valuePropName set to checked because the control does not use value."
+    },
+    {
+      "question": "An edit drawer reopens with stale values. What resets them?",
+      "answer": "Reset fields when switching records and apply the fetched data with setFieldsValue. initialValues alone does not track prop changes."
+    }
+  ],
+  "radix-ui": [
+    {
+      "question": "Why use asChild for a Radix trigger?",
+      "answer": "Pass primitive behavior to a supplied element instead of wrapping it."
+    },
+    {
+      "question": "Why forward refs and spread props?",
+      "answer": "The primitive needs event handlers and a DOM reference for measurement and focus."
+    },
+    {
+      "question": "A dialog opened from a menu loses focus on close. What should restore it?",
+      "answer": "The original menu item may be unmounted. Use close autofocus handling to focus the persistent menu trigger."
+    }
+  ],
+  "motion": [
+    {
+      "question": "How does a motion element express an animation target?",
+      "answer": "Animate declarative targets on ordinary elements."
+    },
+    {
+      "question": "Why wrap removals with AnimatePresence?",
+      "answer": "It keeps exiting children mounted until their exit animation finishes."
+    },
+    {
+      "question": "A reordered feed animates the wrong cards. What identity is missing?",
+      "answer": "Key cards by persistent record ID and enable layout animation. Index keys associate positions with different records after sorting."
+    }
+  ],
+  "recharts": [
+    {
+      "question": "How does a Recharts line choose its values?",
+      "answer": "Connect a series to a property on each chart record."
+    },
+    {
+      "question": "What does ResponsiveContainer observe?",
+      "answer": "It measures the parent space. Percentage heights need a parent with a defined height."
+    },
+    {
+      "question": "A live chart stalls on every event. Where can work be reduced?",
+      "answer": "Batch arrivals, bound the time window and downsample while preserving peaks. Disable repeated entry animations."
+    }
+  ],
+  "lodash-es": [
+    {
+      "question": "When should search input use debounce?",
+      "answer": "Delay a call until a quiet period groups repeated changes."
+    },
+    {
+      "question": "When is throttle preferable?",
+      "answer": "Use throttle for periodic updates during continuous input such as scroll tracking."
+    },
+    {
+      "question": "A search fires after unmount and uses an old filter. How do you fix it?",
+      "answer": "Keep a stable debounced function, pass current arguments explicitly and cancel pending calls in cleanup. Abort in-flight requests separately."
+    }
+  ],
+  "hook-form-resolvers": [
+    {
+      "question": "How does a resolver connect a schema to field errors?",
+      "answer": "Translate external validation results into React Hook Form values and field errors."
+    },
+    {
+      "question": "When is synchronous mode unsafe?",
+      "answer": "A schema with asynchronous refinements needs async parsing. Synchronous execution cannot await the result."
+    },
+    {
+      "question": "A parsed amount reaches checkout as a string. What should you inspect?",
+      "answer": "Check raw mode and the schema transform. Type form inputs separately from resolver output and test the actual submit payload."
+    }
+  ],
+  "socket-io-client": [
+    {
+      "question": "How can a Socket.IO sender receive confirmation of an event?",
+      "answer": "Let a receiver respond to a particular emitted event with a callback."
+    },
+    {
+      "question": "What does an acknowledgement timeout prove?",
+      "answer": "Only that a reply did not arrive in time. The server may already have committed the change."
+    },
+    {
+      "question": "Reconnecting clients duplicate chat messages. How can retries be safe?",
+      "answer": "Assign client operation IDs and deduplicate writes on the server. Resume from a durable sequence for missed messages."
+    }
+  ],
+  "react-i18next": [
+    {
+      "question": "Why split translations into namespaces?",
+      "answer": "Split messages by feature and load only the dictionaries in use."
+    },
+    {
+      "question": "Why use Trans for rich text?",
+      "answer": "It lets translators reorder embedded React elements alongside text without raw HTML."
+    },
+    {
+      "question": "The first client render uses a different language from SSR. What must be shared?",
+      "answer": "Pass the request language and initial translation resources to the client before hydration. Use request-scoped instances."
+    }
+  ],
+  "sentry-for-react": [
+    {
+      "question": "How do you report an exception handled by your own code?",
+      "answer": "Send exceptions and context to a project for diagnosis."
+    },
+    {
+      "question": "What does a source map resolve?",
+      "answer": "It maps minified positions to source locations when uploaded artifacts match the deployed bundle."
+    },
+    {
+      "question": "Crash reports contain customer email addresses. Where should filtering happen?",
+      "answer": "Avoid collecting sensitive fields and scrub events before sending. Review breadcrumbs and replay masking separately."
+    }
+  ],
+  "sass": [
+    {
+      "question": "How does @use expose Sass members?",
+      "answer": "Share variables, functions and mixins with namespaced access through @use."
+    },
+    {
+      "question": "When is a CSS variable better than a Sass variable?",
+      "answer": "Use CSS variables for runtime theme changes. Sass variables are evaluated during compilation."
+    },
+    {
+      "question": "A theme build repeats base styles in every entry. What should be separated?",
+      "answer": "Keep shared tokens in modules without emitted CSS and include global rules in one entry. Module deduplication applies per compilation."
+    }
+  ],
+  "tanstack-virtual": [
+    {
+      "question": "What does a virtualizer return for visible items?",
+      "answer": "Describe which indices to render and their offsets within a scrollable area."
+    },
+    {
+      "question": "Why estimate row size?",
+      "answer": "Unmeasured items still need provisional offsets and a total scroll extent."
+    },
+    {
+      "question": "Prepending history makes a chat jump. What anchor should survive?",
+      "answer": "Record a visible message ID and pixel offset, restore that anchor after prepend and compensate for measured height changes."
+    }
+  ],
+  "ag-grid-react": [
+    {
+      "question": "What role do column definitions play in AG Grid?",
+      "answer": "Describe how grid fields display, filter and sort."
+    },
+    {
+      "question": "When is a valueGetter needed?",
+      "answer": "Use a pure getter for computed values such as price times quantity. A formatter changes presentation only."
+    },
+    {
+      "question": "Replacing row data clears selection. How can rows be reconciled?",
+      "answer": "Provide getRowId with a stable unique key and update changed rows immutably so state follows records."
+    }
+  ],
+  "d3": [
+    {
+      "question": "How can D3 map a sales value to a pixel position?",
+      "answer": "Map a data domain into a visual range such as pixel coordinates."
+    },
+    {
+      "question": "How does a keyed join differ from an index join?",
+      "answer": "It matches nodes by identity across updates so reordered data retains the correct element."
+    },
+    {
+      "question": "React and D3 both remove chart nodes. Who should own updates?",
+      "answer": "Use D3 for scales and geometry with React rendering SVG, or isolate imperative joins inside a dedicated ref with cleanup."
+    }
+  ],
+  "react-select": [
+    {
+      "question": "How can React Select identify options across fresh API responses?",
+      "answer": "Use getOptionValue to compare options by a stable string value."
+    },
+    {
+      "question": "How do controlled input and selected value differ?",
+      "answer": "inputValue controls typed search text. value represents selected option objects."
+    },
+    {
+      "question": "A remote select loses labels when the result page changes. What should persist?",
+      "answer": "Keep selected objects independently of the latest options and resolve saved IDs to labels. Ignore stale responses."
+    }
+  ],
+  "mantine": [
+    {
+      "question": "What belongs in MantineProvider?",
+      "answer": "Supply theme configuration and CSS variables to components."
+    },
+    {
+      "question": "Why use the Styles API?",
+      "answer": "It targets named internal parts without depending on generated class names."
+    },
+    {
+      "question": "A dark page flashes light before hydration. How should initialization work?",
+      "answer": "Set the initial colour scheme before paint with ColorSchemeScript and match the provider default and storage configuration."
+    }
+  ],
+  "tailwind-merge": [
+    {
+      "question": "Which padding survives merging p-2 with p-4?",
+      "answer": "Remove superseded Tailwind utilities within recognized conflict groups."
+    },
+    {
+      "question": "Why can px followed by pr keep both classes?",
+      "answer": "Right padding overrides only one side. The earlier horizontal class still supplies left padding."
+    },
+    {
+      "question": "Custom spacing utilities disappear unexpectedly. How do you prevent bad merges?",
+      "answer": "Extend the merge configuration with accurate groups and directional conflicts. Test both argument orders and modifiers."
+    }
+  ],
+  "class-variance-authority": [
+    {
+      "question": "How does CVA turn a size prop into classes?",
+      "answer": "Map typed component props to reusable class combinations."
+    },
+    {
+      "question": "What are compound variants?",
+      "answer": "They add classes only when several conditions match, such as small and destructive."
+    },
+    {
+      "question": "A button recipe emits conflicting classes after consumer overrides. Who resolves them?",
+      "answer": "Define precedence at the component boundary. Use a compatible merger for Tailwind because CVA assembles strings without resolving CSS conflicts."
+    }
+  ],
+  "redux-persist": [
+    {
+      "question": "What happens during Redux Persist rehydration?",
+      "answer": "Restore saved Redux state from storage into the live store."
+    },
+    {
+      "question": "What does PersistGate delay?",
+      "answer": "It delays rendering its subtree until persistence bootstraps, avoiding a flash of default state."
+    },
+    {
+      "question": "An upgrade changes a persisted object into an array. How can rollout be safe?",
+      "answer": "Version the persisted state and migrate older shapes before reconciliation. Test missing fields and purge incompatible records."
+    }
+  ],
+  "jotai": [
+    {
+      "question": "Where does a Jotai atom keep its current value?",
+      "answer": "Represent independently subscribable state with values held in a store."
+    },
+    {
+      "question": "How does a derived atom track dependencies?",
+      "answer": "Reads through get establish dependencies that trigger recomputation when values change."
+    },
+    {
+      "question": "An atom created during render causes a loop. What identity must survive?",
+      "answer": "Keep the atom definition at module scope or memoize it per stable key. A new object describes a new atom every render."
+    }
+  ],
+  "day-js": [
+    {
+      "question": "What happens to the original Day.js instance after add?",
+      "answer": "Return a new instance for operations such as adding a day by default."
+    },
+    {
+      "question": "How do plugins extend parsing?",
+      "answer": "Register customParseFormat before parsing an explicit pattern and use strict mode to reject mismatches."
+    },
+    {
+      "question": "Users see different deadlines for the same timestamp. How should zones be handled?",
+      "answer": "Store an instant with an offset and explicitly convert it to the display zone using UTC and timezone plugins."
+    }
+  ],
+  "lucide-react": [
+    {
+      "question": "How do you control a Lucide icon’s dimensions?",
+      "answer": "Render individual symbols as inline SVG with configurable size and stroke."
+    },
+    {
+      "question": "How does currentColor help theming?",
+      "answer": "The stroke inherits text colour so parent state can drive both icon and label."
+    },
+    {
+      "question": "A dynamic icon picker bloats the initial bundle. What should change?",
+      "answer": "Use a bounded map of named imports or lazy load the full picker. Inspect chunks for accidental namespace imports."
+    }
+  ],
+  "chakra-ui": [
+    {
+      "question": "How does a Chakra recipe standardize button variants?",
+      "answer": "Define reusable component styles and variants that consume design tokens."
+    },
+    {
+      "question": "Why use semantic tokens?",
+      "answer": "They name intent such as foreground and resolve to different values across conditions."
+    },
+    {
+      "question": "Custom colours fail in portalled menus. What scope should be inspected?",
+      "answer": "Check where theme variables are defined relative to the portal target. Move shared tokens to a common ancestor."
+    }
+  ],
+  "next-js-bundle-analyzer": [
+    {
+      "question": "What can a bundle treemap reveal about a Next.js route?",
+      "answer": "Visualize which modules contribute to generated chunks."
+    },
+    {
+      "question": "Why separate client and server reports?",
+      "answer": "Server dependencies affect deployment while client chunks affect browser transfer and execution."
+    },
+    {
+      "question": "A small widget imports a huge locale catalog. How can the report guide a fix?",
+      "answer": "Trace the import chain in a webpack production build, narrow the locale import and compare initial route chunks after rebuilding."
+    }
+  ],
+  "emotion": [
+    {
+      "question": "How does Emotion turn a css prop into applied styles?",
+      "answer": "Attach styles to a component through Emotion’s JSX processing."
+    },
+    {
+      "question": "Why must a custom component forward className?",
+      "answer": "Emotion passes generated class names to the component. Without forwarding them the DOM receives no styles."
+    },
+    {
+      "question": "SSR styles appear in different orders across requests. How do you isolate them?",
+      "answer": "Create a cache per request and align cache keys and insertion order with hydration. Extract styles from the matching cache."
+    }
+  ],
+  "gsap": [
+    {
+      "question": "What does a GSAP timeline coordinate?",
+      "answer": "Sequence tweens with shared playback and position controls."
+    },
+    {
+      "question": "How do relative positions overlap animations?",
+      "answer": "A negative offset from the end starts the next tween before the previous one finishes."
+    },
+    {
+      "question": "Development remounts duplicate scroll animations. What cleanup is reliable?",
+      "answer": "Scope setup with gsap.context and revert it during effect cleanup. Remove external listeners created outside the context."
+    }
+  ],
+  "dnd-kit": [
+    {
+      "question": "How do sensors start a dnd kit interaction?",
+      "answer": "Translate pointer or keyboard input into drag lifecycle events."
+    },
+    {
+      "question": "How does collision detection affect dropping?",
+      "answer": "It chooses a target among measured droppable areas. Pointer-only algorithms need a keyboard fallback."
+    },
+    {
+      "question": "Reordering during a remote update loses items. What should a move store?",
+      "answer": "Record active and target IDs rather than stale indices. Recompute positions against the latest list and handle deleted targets."
+    }
+  ],
+  "three-js": [
+    {
+      "question": "Why put Three.js meshes under a common parent?",
+      "answer": "Organize objects in a transform hierarchy rendered through a camera."
+    },
+    {
+      "question": "Why reuse geometry and materials?",
+      "answer": "Identical meshes can share GPU resources. Instancing can also reduce draw calls."
+    },
+    {
+      "question": "Navigating between scenes grows GPU memory. Why is removing meshes insufficient?",
+      "answer": "Dispose unused geometries, materials and textures explicitly. Track ownership so shared resources survive until the last consumer leaves."
+    }
+  ],
+  "tanstack-router": [
+    {
+      "question": "How can a route validate URL search state?",
+      "answer": "Validate URL state into a shape consumed by routes and links."
+    },
+    {
+      "question": "What does loaderDeps control?",
+      "answer": "It selects search values that participate in loader identity and cache reuse."
+    },
+    {
+      "question": "Changing a sort parameter shows old loader results. What should be keyed?",
+      "answer": "Include sort and filters in loaderDeps and any downstream query key. Omit unrelated presentation state."
+    }
+  ],
+  "react-intersection-observer": [
+    {
+      "question": "How can a component detect entry into a scrolling panel?",
+      "answer": "Expose intersection changes without continuous manual scroll calculations."
+    },
+    {
+      "question": "How does rootMargin change the trigger?",
+      "answer": "A positive margin expands the root so prefetching can begin before the element enters view."
+    },
+    {
+      "question": "A visible sentinel starts duplicate page requests. How do you guard it?",
+      "answer": "Check hasNextPage and in-flight status and deduplicate by cursor. Stop observing once exhausted."
+    }
+  ],
+  "graphql-request": [
+    {
+      "question": "Why create a GraphQLClient instead of calling fetch directly?",
+      "answer": "Send GraphQL documents with variables and shared request settings."
+    },
+    {
+      "question": "Why pass variables separately?",
+      "answer": "Keep the document stable and let GraphQL handle input coercion instead of interpolating user text."
+    },
+    {
+      "question": "A dashboard loses useful fields when one resolver fails. How do you handle partial success?",
+      "answer": "Use rawRequest with an appropriate error policy such as all. Inspect errors and data before rendering each region."
+    }
+  ],
+  "trpc-react-query": [
+    {
+      "question": "How does a tRPC client learn procedure input types?",
+      "answer": "Infer client input and output from a server router type."
+    },
+    {
+      "question": "Why retain runtime input validation?",
+      "answer": "Types disappear at runtime and external clients can send arbitrary payloads."
+    },
+    {
+      "question": "Updating one record leaves filtered lists stale. Which caches need work?",
+      "answer": "Update the known detail entry and invalidate affected list procedures across inputs. Account for records moving between filters."
+    }
+  ],
+  "headless-ui": [
+    {
+      "question": "Which responsibilities does Headless UI retain for an unstyled menu?",
+      "answer": "Provide keyboard and focus behavior while leaving visual styling to the application."
+    },
+    {
+      "question": "How do data attributes support styling?",
+      "answer": "They expose internal states such as focus or selection to CSS without parallel React state."
+    },
+    {
+      "question": "A custom menu trigger stops responding after a redesign. What contract broke?",
+      "answer": "Ensure the custom element forwards its ref and supplied event props to a focusable DOM node. Test Enter and Escape."
+    }
+  ],
+  "react-aria-components": [
+    {
+      "question": "Why should selectable collection items have stable keys?",
+      "answer": "Give selectable items stable identities across sorting and updates."
+    },
+    {
+      "question": "Why provide textValue for complex items?",
+      "answer": "Typeahead and accessible descriptions need a plain text representation when children are rich markup."
+    },
+    {
+      "question": "Selecting all on a paginated table affects only loaded rows. How should scope be represented?",
+      "answer": "Handle the special all selection separately from a finite set. Send the filter and exclusions to the server for dataset-wide actions."
+    }
+  ],
+  "classnames": [
+    {
+      "question": "How can classnames express an active tab?",
+      "answer": "Include object keys whose values are truthy in a class string."
+    },
+    {
+      "question": "Why use the bind variant with CSS modules?",
+      "answer": "It maps local names to generated module names while retaining conditional syntax."
+    },
+    {
+      "question": "A base class remains after an override passes false. Why?",
+      "answer": "The default joiner cannot retract earlier strings. Compute one final condition or use the dedupe variant and test ordering."
+    }
+  ],
+  "react-daypicker": [
+    {
+      "question": "How does DayPicker represent different selection modes?",
+      "answer": "Choose single dates, multiple dates or ranges with matching selection shapes."
+    },
+    {
+      "question": "How are disabled dates different from hidden dates?",
+      "answer": "Disabled days remain visible but unavailable. Hidden days are omitted from normal display."
+    },
+    {
+      "question": "A hotel range crosses unavailable nights. How should validation work?",
+      "answer": "Use excludeDisabled for range selection and revalidate availability on the server before confirming the reservation."
+    }
+  ],
+  "react-datepicker": [
+    {
+      "question": "How do you control the selected date from React state?",
+      "answer": "Pass the selected Date and update it through onChange."
+    },
+    {
+      "question": "How does a range change the callback value?",
+      "answer": "A range can have a start with a missing end. Model that intermediate state explicitly."
+    },
+    {
+      "question": "A birthday shifts a day after saving. What serialization caused it?",
+      "answer": "UTC conversion of local midnight can change the date. Persist calendar components as a date-only value for birthdays."
+    }
+  ],
+  "mobx": [
+    {
+      "question": "What makes an observable read reactive in MobX?",
+      "answer": "Track observable properties read during reactive work."
+    },
+    {
+      "question": "Why use computed values for derived totals?",
+      "answer": "They cache derived work while observed and invalidate when relevant inputs change."
+    },
+    {
+      "question": "An observer misses updates after destructuring outside render. Why?",
+      "answer": "Tracking occurs during the observed execution. Pass the observable object through and read its properties inside the observer."
+    }
+  ],
+  "xstate": [
+    {
+      "question": "How does a machine constrain allowed events?",
+      "answer": "Describe legal transitions between explicit states in response to events."
+    },
+    {
+      "question": "What distinguishes guards from actions?",
+      "answer": "Guards decide whether a transition is enabled. Actions perform effects when a transition runs."
+    },
+    {
+      "question": "A cancelled checkout still receives a success event. How do you prevent an invalid transition?",
+      "answer": "Invoke payment work within the submitting state and accept completion only there. Use backend idempotency because stopping an actor cannot undo payment."
+    }
+  ],
+  "react-chart-js-2": [
+    {
+      "question": "What does react-chartjs-2 manage around a canvas?",
+      "answer": "Connect React props to a Chart.js instance and its canvas lifecycle."
+    },
+    {
+      "question": "Why register scales and elements separately?",
+      "answer": "Tree-shakable Chart.js builds require the pieces used by the chart type."
+    },
+    {
+      "question": "Two series swap styles after a refresh. What identity should persist?",
+      "answer": "Provide unique stable dataset identifiers through datasetIdKey when labels change or collide. Keep identifiers independent of translated text."
+    }
+  ],
+  "react-flow": [
+    {
+      "question": "Who owns nodes and edges in a controlled flow?",
+      "answer": "Keep node and edge arrays in application state and apply change events."
+    },
+    {
+      "question": "Why memoize nodeTypes?",
+      "answer": "A stable mapping avoids recreating component definitions on every graph update."
+    },
+    {
+      "question": "A large editor lags while dragging one node. How can updates be narrowed?",
+      "answer": "Subscribe panels to selected IDs separately from node positions. Memoize node components and avoid serializing the entire graph on every move."
+    }
+  ],
+  "react-virtuoso": [
+    {
+      "question": "How can Virtuoso handle rows of unknown height?",
+      "answer": "Track variable item heights so a list can virtualize dynamic content."
+    },
+    {
+      "question": "What does followOutput control?",
+      "answer": "It determines whether appending items scrolls toward the end, usually when already at the bottom."
+    },
+    {
+      "question": "Loading older chat messages changes the reading position. How do you preserve it?",
+      "answer": "Decrease firstItemIndex by the prepended count alongside the data update. Use stable message keys and reserve image space."
+    }
+  ],
+  "react-icons": [
+    {
+      "question": "How do you render an icon from a specific icon family?",
+      "answer": "Use SVG components from several icon families through one interface."
+    },
+    {
+      "question": "How can IconContext reduce repetition?",
+      "answer": "Set shared size and colour defaults around a subtree while allowing individual overrides."
+    },
+    {
+      "question": "A toolbar imports several entire icon families. How do you reduce startup cost?",
+      "answer": "Import specific icons from their pack paths, avoid indexing namespace imports dynamically and compare production chunks."
+    }
+  ],
+  "react-dropzone": [
+    {
+      "question": "Which checks can a dropzone perform before upload?",
+      "answer": "Filter dropped files by configured type, size and count before upload."
+    },
+    {
+      "question": "Why spread getRootProps and getInputProps?",
+      "answer": "They supply coordinated event handlers, references and accessibility attributes for both click and drop."
+    },
+    {
+      "question": "A renamed executable passes the drop filter. Where is enforcement needed?",
+      "answer": "Validate actual content, size and permissions on the server. Client MIME metadata is only a usability hint."
+    }
+  ],
+  "react-markdown": [
+    {
+      "question": "How can React render Markdown without manually building HTML?",
+      "answer": "Parse Markdown into a tree and render React elements without manually inserting HTML."
+    },
+    {
+      "question": "How do remark and rehype plugins differ?",
+      "answer": "Remark works on Markdown syntax trees. Rehype processes the resulting HTML tree."
+    },
+    {
+      "question": "A CMS requests raw HTML in user posts. How can rendering stay constrained?",
+      "answer": "Prefer disabling raw HTML. If required, parse it and sanitize the resulting tree with a restrictive schema after unsafe transforms."
+    }
+  ],
+  "sonner": [
+    {
+      "question": "Where should Sonner notifications be mounted?",
+      "answer": "Mount a Toaster to display notifications triggered from application code."
+    },
+    {
+      "question": "How can a promise drive notifications?",
+      "answer": "Associate loading, success and error messages with one promise lifecycle."
+    },
+    {
+      "question": "Rapid autosaves flood the screen. How can feedback stay accurate?",
+      "answer": "Reuse a stable toast ID per document and ignore completions older than the current save revision."
+    }
+  ],
+  "react-hot-toast": [
+    {
+      "question": "How can a loading toast become a success message in place?",
+      "answer": "Replace an existing notification by passing its ID to another toast call."
+    },
+    {
+      "question": "How do dismiss and remove differ?",
+      "answer": "Dismiss allows the exit animation. Remove immediately drops the notification."
+    },
+    {
+      "question": "A failed upload leaves a permanent loading indicator. How do you close every path?",
+      "answer": "Capture the loading ID and update it on success, rejection and cancellation. Use toast.promise for a straightforward promise lifecycle."
+    }
+  ],
+  "react-dnd": [
+    {
+      "question": "What does a React DnD backend connect?",
+      "answer": "Adapt input events into a shared drag monitor and source or target connectors."
+    },
+    {
+      "question": "What does a collect function return?",
+      "answer": "It selects monitor state for rendering, such as whether a valid item is currently over the target."
+    },
+    {
+      "question": "Nested drop targets both save the move. How can the parent avoid duplicates?",
+      "answer": "Check monitor.didDrop inside the parent drop handler and skip persistence if a child already handled it."
+    }
+  ],
+  "react-spring": [
+    {
+      "question": "What determines the motion of a spring?",
+      "answer": "Interpolate animated properties using spring dynamics rather than a fixed duration."
+    },
+    {
+      "question": "How does friction affect overshoot?",
+      "answer": "Higher damping dissipates energy faster and can suppress oscillation. Tension controls restoring force."
+    },
+    {
+      "question": "A drag release jumps when React rerenders. Who should drive the transform?",
+      "answer": "Use a single spring controller for gesture updates and settling. Set immediate during drag and animate from the current value on release."
+    }
+  ],
+  "embla-carousel": [
+    {
+      "question": "What is a carousel scroll snap?",
+      "answer": "Define the positions where a carousel can settle after navigation."
+    },
+    {
+      "question": "Why read selectedScrollSnap after selection?",
+      "answer": "The selected snap can differ from a raw slide index when slides are grouped."
+    },
+    {
+      "question": "A responsive carousel accumulates duplicate listeners. What cleanup is missing?",
+      "answer": "Subscriptions survive reinitialization. Subscribe once per API instance and remove the exact callback with off on cleanup."
+    }
+  ],
+  "lottie-react": [
+    {
+      "question": "What does Lottie React consume to play a design export?",
+      "answer": "Render exported Lottie JSON with playback controlled through props or a ref."
+    },
+    {
+      "question": "Why keep initialSegment stable?",
+      "answer": "Changing the segment array identity can restart playback during unrelated renders."
+    },
+    {
+      "question": "A grid of animations drains battery offscreen. How can it be limited?",
+      "answer": "Lazy mount visible animations, pause hidden instances and provide a static reduced-motion fallback. Profile complex SVG layers."
+    }
+  ],
+  "react-bootstrap": [
+    {
+      "question": "How does React Bootstrap separate styling from interactions?",
+      "answer": "Use React state and props for Bootstrap interactions while loading compatible CSS separately."
+    },
+    {
+      "question": "What does the as prop change?",
+      "answer": "It changes the rendered element. Check that keyboard and link semantics match the new tag."
+    },
+    {
+      "question": "Dropdowns toggle twice after a migration. What dependency should be investigated?",
+      "answer": "Remove duplicate Bootstrap JavaScript behavior on elements already managed by React Bootstrap. Retain the matching stylesheet."
+    }
+  ],
+  "primereact": [
+    {
+      "question": "Why choose an unstyled PrimeReact component?",
+      "answer": "Reuse component behavior while supplying application-owned visual styling."
+    },
+    {
+      "question": "Why use pass-through properties?",
+      "answer": "Target documented internal elements for attributes and styling without brittle DOM traversal."
+    },
+    {
+      "question": "A server-backed table selects rows from the wrong page. How should selection persist?",
+      "answer": "Store selected record IDs independently of the loaded page and reconcile them after remote filtering. Avoid position-based identity."
+    }
+  ],
+  "heroui": [
+    {
+      "question": "Does a HeroUI v3 React app need a provider to render a button?",
+      "answer": "No. Import Button from @heroui/react and load the required styles. A provider wrapper from a v2 tutorial is unnecessary in v3."
+    },
+    {
+      "question": "What do you lose when you use only @heroui/styles?",
+      "answer": "The CSS supplies visual states, but it cannot implement keyboard navigation or focus management. React components supply those behaviours through React Aria."
+    },
+    {
+      "question": "A team ports a styled dialog to another framework. Why does a visual snapshot miss a regression?",
+      "answer": "The same CSS can hide broken interaction semantics. Test initial focus, Tab containment, Escape, focus restoration and the accessible name with the new framework’s dialog primitive."
+    }
+  ],
+  "ky": [
+    {
+      "question": "Which fetch tasks does Ky simplify for JSON requests?",
+      "answer": "Wrap fetch with convenient response parsing and HTTP error handling."
+    },
+    {
+      "question": "Why distinguish HTTPError from a network failure?",
+      "answer": "HTTPError carries a response and status. A connection failure may have no server response."
+    },
+    {
+      "question": "Retrying a timed-out payment risks duplicate charges. Which policy is safe?",
+      "answer": "Avoid automatic retries for non-idempotent writes unless the server deduplicates a stable operation key. Reconcile unknown outcomes first."
+    }
+  ],
+  "urql": [
+    {
+      "question": "How do exchanges process urql operations?",
+      "answer": "Compose operation processing for caching, transport and other client concerns."
+    },
+    {
+      "question": "What does cache-and-network return?",
+      "answer": "A cached result may be emitted first while a fresh operation runs in the background."
+    },
+    {
+      "question": "A mutation misses updates in related queries. When does normalized caching help?",
+      "answer": "Graphcache can update shared entities by key. List membership and pagination still require explicit update or invalidation logic."
+    }
+  ],
+  "react-use-websocket": [
+    {
+      "question": "How can several widgets reuse one WebSocket?",
+      "answer": "Allow multiple subscribers to reuse a connection for the same URL with share enabled."
+    },
+    {
+      "question": "How does sendJsonMessage handle objects?",
+      "answer": "It serializes a value before sending. The receiver must still validate the decoded payload."
+    },
+    {
+      "question": "An outage causes synchronized reconnects across clients. What strategy reduces load?",
+      "answer": "Use capped exponential backoff with jitter and stop retrying permanent authorization failures. Resume using a last-seen cursor."
+    }
+  ],
+  "valtio": [
+    {
+      "question": "What should a Valtio component read during render?",
+      "answer": "Read immutable snapshots for rendering while updating the source proxy."
+    },
+    {
+      "question": "Why mutate the proxy instead of the snapshot?",
+      "answer": "Snapshots represent a particular version. Writes belong on the live reactive source."
+    },
+    {
+      "question": "A component stays subscribed to an obsolete nested object. What happened?",
+      "answer": "Replacing a child proxy leaves references to the old child unchanged. Subscribe through the parent when replacement is allowed."
+    }
+  ],
+  "legend-state": [
+    {
+      "question": "How does Legend-State track a nested value?",
+      "answer": "Access nested observable values and subscribe to reads inside tracked contexts."
+    },
+    {
+      "question": "How does peek differ from get?",
+      "answer": "Peek reads without establishing a reactive dependency. Use get when a change should update the observer."
+    },
+    {
+      "question": "Offline changes overwrite newer server edits. What policy is missing?",
+      "answer": "Persist pending changes with revision metadata and define conflict resolution on reconnect. Test concurrent edits to the same field."
+    }
+  ],
+  "vanilla-extract": [
+    {
+      "question": "When does vanilla-extract generate CSS?",
+      "answer": "Compile typed style declarations into CSS files during the build."
+    },
+    {
+      "question": "How can styles still vary at runtime?",
+      "answer": "Use predefined classes or CSS custom properties for values supplied after compilation."
+    },
+    {
+      "question": "Tenant colours require a new build for every customer. How do you avoid it?",
+      "answer": "Compile a theme contract once and assign validated CSS variables at runtime. Keep structural rules static."
+    }
+  ],
+  "tailwind-variants": [
+    {
+      "question": "How can a single variant style a card and its title together?",
+      "answer": "Define coordinated classes for multiple parts of one component."
+    },
+    {
+      "question": "How does a compound slot differ from a base slot?",
+      "answer": "It applies extra classes to selected slots when variant conditions match."
+    },
+    {
+      "question": "A shared component loses styles in a consuming app. What should the build scan?",
+      "answer": "Include the package files containing complete utility names in Tailwind source detection or distribute compiled CSS. Test the published package."
+    }
+  ],
+  "tanstack-form": [
+    {
+      "question": "How can a large TanStack form limit field rerenders?",
+      "answer": "Subscribe controls to their own values and metadata instead of rerendering the entire form."
+    },
+    {
+      "question": "When should validation run on blur?",
+      "answer": "Use blur for feedback that would distract during typing. Always validate again on submission."
+    },
+    {
+      "question": "An availability check reports an old username as valid. How can races be controlled?",
+      "answer": "Debounce async validation, cancel obsolete requests and associate results with the checked value. Enforce uniqueness on the server."
+    }
+  ],
+  "react-number-format": [
+    {
+      "question": "How can a currency input keep its value separate from display text?",
+      "answer": "Separate displayed separators and prefixes from the underlying numeric string."
+    },
+    {
+      "question": "Why use onValueChange instead of reading the input text?",
+      "answer": "It exposes formattedValue, value and floatValue separately so consumers can choose the representation."
+    },
+    {
+      "question": "Large monetary amounts lose cents in storage. Which representation avoids it?",
+      "answer": "Keep the numeric string and convert to exact minor units or decimal arithmetic. Avoid a floating-point round trip."
+    }
+  ],
+  "react-transition-group": [
+    {
+      "question": "Which lifecycle phases can a Transition expose?",
+      "answer": "Expose entering, entered, exiting and exited phases for mount animations."
+    },
+    {
+      "question": "Why provide nodeRef?",
+      "answer": "It gives the transition a direct DOM reference without relying on legacy DOM lookup."
+    },
+    {
+      "question": "A keyed list animates the wrong node after deletion. What should be unique?",
+      "answer": "Assign each keyed transition its own stable ref and keep it mounted through exit. Match timeout to actual CSS timing."
+    }
+  ],
+  "use-gesture": [
+    {
+      "question": "How can a second drag start from the previous position?",
+      "answer": "Track accumulated movement across multiple drag interactions."
+    },
+    {
+      "question": "How does movement differ from offset?",
+      "answer": "Movement starts again for each gesture. Offset can preserve the prior displacement."
+    },
+    {
+      "question": "Horizontal swipes block vertical page scrolling on mobile. How should input be shared?",
+      "answer": "Allow native vertical panning with touch-action pan-y and constrain gesture handling to the horizontal axis. Test cancellation on touch devices."
+    }
+  ],
+  "lenis": [
+    {
+      "question": "How does Lenis smooth a scroll target?",
+      "answer": "Smooth scrolling by advancing a scroll target across animation frames."
+    },
+    {
+      "question": "Who should drive raf when autoRaf is enabled?",
+      "answer": "Let Lenis schedule frames itself. A second loop adds redundant work."
+    },
+    {
+      "question": "A page keeps scrolling after route changes. What lifecycle should be audited?",
+      "answer": "Destroy the old instance and cancel custom frame callbacks on unmount. Respect reduced motion and preserve keyboard navigation."
+    }
+  ],
+  "drei": [
+    {
+      "question": "Which parts of a Fiber scene can Drei simplify?",
+      "answer": "Compose reusable controls, loaders and scene utilities inside a Fiber canvas."
+    },
+    {
+      "question": "Why preload a GLTF model?",
+      "answer": "Start loading before the model mounts to reduce visible suspension at the cost of earlier network use."
+    },
+    {
+      "question": "Multiple copies of a cached model disappear from earlier locations. Why?",
+      "answer": "A scene object can have only one parent. Clone the hierarchy for each instance and share immutable geometry where safe."
+    }
+  ],
+  "echarts-for-react": [
+    {
+      "question": "How do you configure series through echarts-for-react?",
+      "answer": "Pass an ECharts configuration object through a React wrapper."
+    },
+    {
+      "question": "When does notMerge matter?",
+      "answer": "It replaces previous options instead of merging, useful when removed series would otherwise linger."
+    },
+    {
+      "question": "A chart opens blank inside a hidden tab. How should sizing recover?",
+      "answer": "Give its container a real height and call resize after the tab becomes visible. Observe container changes beyond window resize."
+    }
+  ],
+  "visx": [
+    {
+      "question": "Why use visx for a custom SVG chart?",
+      "answer": "Compose React SVG marks with scale and layout utilities instead of configuring a complete chart."
+    },
+    {
+      "question": "Why separate plot coordinates from margins?",
+      "answer": "Compute scales using the inner dimensions and translate the group once so axes and marks align."
+    },
+    {
+      "question": "A tooltip drifts when a chart is scaled. Which coordinate frame matters?",
+      "answer": "Convert pointer coordinates into the local SVG group before scale inversion. Account for transforms rather than subtracting page offsets alone."
+    }
+  ],
+  "nivo": [
+    {
+      "question": "What controls the dimensions of a responsive Nivo chart?",
+      "answer": "Adapt a chart to its parent dimensions using a responsive chart component from a chart package."
+    },
+    {
+      "question": "Does installing core provide every chart?",
+      "answer": "Install the specific chart package such as @nivo/bar. Core supplies shared infrastructure."
+    },
+    {
+      "question": "Thousands of SVG bars make hover sluggish. What changes with canvas?",
+      "answer": "Canvas reduces DOM nodes but loses individual element semantics. Provide a data table and test hit detection and keyboard alternatives."
+    }
+  ]
+}
